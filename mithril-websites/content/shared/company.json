@@ -1,0 +1,91 @@
+{
+  "umbrella": "Mithril Technologies",
+  "arms": [
+    {
+      "key": "engineering",
+      "display_name": "Mithril Engineering and Consulting",
+      "short_name": "Mithril Engineering",
+      "earlier_name": "Mithril Engineering Group",
+      "legal_name": "CONFIRM"
+    },
+    {
+      "key": "manufacturing",
+      "display_name": "Mithril Manufacturing",
+      "short_name": "Mithril Manufacturing",
+      "legal_name": "CONFIRM"
+    }
+  ],
+  "founded": 2023,
+  "origin": "A workshop in Maadi, Cairo",
+  "city": "Cairo",
+  "country": "Egypt",
+  "street_address": "CONFIRM",
+  "email": "info@mithril-eg.com",
+  "phone": "+201225499935",
+  "whatsapp": "+201225499935",
+  "current_site": "https://www.mithril-eg.com",
+  "linkedin": "CONFIRM",
+  "values": [
+    "Innovation",
+    "Tailored solutions",
+    "Customer centricity",
+    "Resilience"
+  ],
+  "mission_on_current_site": "Our mission is to enable our clients maximize their profitability.",
+  "leadership": [
+    {
+      "name": "Eng. Abdulrahman El Attar",
+      "title": "Chief Executive Officer"
+    },
+    {
+      "name": "Eng. Moataz Nour",
+      "title": "Board member, process safety"
+    },
+    {
+      "name": "Eng. Hossam Omar",
+      "title": "Board member, corrosion and cathodic protection"
+    },
+    {
+      "name": "Eng. Ahmed El Gendy",
+      "title": "Board member, inspection and risk-based inspection"
+    },
+    {
+      "name": "Eng. Amr Salah",
+      "title": "Board member, reliability"
+    }
+  ],
+  "timeline": [
+    {
+      "when": "2023",
+      "what": "Founded in Maadi, Cairo"
+    },
+    {
+      "when": "Q4 2024",
+      "what": "First production batch"
+    },
+    {
+      "when": "Late 2024",
+      "what": "Senior partners join; engineering arm grows"
+    },
+    {
+      "when": "September 2025",
+      "what": "PPC modernisation programme starts"
+    },
+    {
+      "when": "January 2026",
+      "what": "Sonker appointment"
+    },
+    {
+      "when": "Q3 2026",
+      "what": "AIPSM software suite launched"
+    },
+    {
+      "when": "September 2026",
+      "what": "Systems delivered for PetroChina in Iraq"
+    },
+    {
+      "when": "October 2026",
+      "what": "Delta Fertilizers programme starts"
+    }
+  ]
+}

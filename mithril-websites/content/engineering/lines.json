@@ -1,0 +1,30 @@
+[
+  {
+    "key": "engineering",
+    "nav": "Engineering",
+    "name": "Engineering and consulting",
+    "path": "/engineering/",
+    "promise": "We run the studies and programmes that keep plants safe and running."
+  },
+  {
+    "key": "transformation",
+    "nav": "Transformation",
+    "name": "Business and digital transformation",
+    "path": "/transformation/",
+    "promise": "We build the company around the plant: organisation, processes, materials, finance and systems."
+  },
+  {
+    "key": "ai",
+    "nav": "AI",
+    "name": "AI solutions and forward deployment",
+    "path": "/ai/",
+    "promise": "Our engineers join your site, build AI on your own data and stay until it works."
+  },
+  {
+    "key": "software",
+    "nav": "Software",
+    "name": "Our software",
+    "path": "/software/",
+    "promise": "Our own integrity, reliability and safe-work software, installed on your servers."
+  }
+]

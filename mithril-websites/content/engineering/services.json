@@ -1,0 +1,3312 @@
+[
+  {
+    "slug": "asset-integrity-rbi",
+    "line": "engineering",
+    "path": "/engineering/asset-integrity-rbi/",
+    "name": "Asset integrity management and RBI",
+    "h1": "Asset integrity management and RBI",
+    "title": "Asset integrity management and RBI | Mithril Engineering",
+    "description": "Quantitative risk-based inspection and integrity management systems. Senior engineers in Egypt, working across the region.",
+    "primary_topic": "Asset integrity management and risk-based inspection (RBI) to API 580 and API 581",
+    "summary": "Quantitative risk-based inspection and integrity management systems.",
+    "intro": "We build integrity programmes that put inspection effort where the risk is. Studies are quantitative where the data supports it and stay live after the report is issued.",
+    "scope": [
+      {
+        "item": "Risk-based inspection",
+        "detail": "Qualitative, semi-quantitative and fully quantitative studies to API 580 and API 581 for pressure vessels, piping, exchangers, heaters and relief devices"
+      },
+      {
+        "item": "Damage mechanism review",
+        "detail": "Unit-by-unit identification of credible mechanisms to API 571, with susceptibility and rate assignment"
+      },
+      {
+        "item": "Corrosion loops and circuits",
+        "detail": "Systemisation of piping into corrosion loops, with condition monitoring locations and thickness data analysis"
+      },
+      {
+        "item": "Integrity operating windows",
+        "detail": "Critical, standard and informational limits to API 584, tied to the damage mechanisms they control"
+      },
+      {
+        "item": "Inspection strategy",
+        "detail": "Risk-ranked plans with method, coverage, effectiveness category and next inspection date"
+      },
+      {
+        "item": "Integrity management system",
+        "detail": "Framework, procedures, roles, KPIs and audit protocol for the whole asset base"
+      },
+      {
+        "item": "Gap analysis",
+        "detail": "Baseline of current practice against code and good practice, with a costed roadmap"
+      }
+    ],
+    "deliverables": [
+      "RBI study report and risk register",
+      "Damage mechanism and corrosion loop drawings",
+      "Integrity operating window register",
+      "Risk-based inspection plan",
+      "Integrity management manual"
+    ],
+    "standards": [
+      "API 580",
+      "API 581",
+      "API 571",
+      "API 584",
+      "API 510",
+      "API 570",
+      "API 572",
+      "API 574",
+      "ASME PCC-3"
+    ],
+    "faq": [
+      {
+        "q": "What is the difference between API 580 and API 581?",
+        "a": "API 580 sets the requirements for a risk-based inspection programme. API 581 gives a quantitative method for calculating probability and consequence of failure. We work to both."
+      },
+      {
+        "q": "Will the study go out of date?",
+        "a": "Not if it stays live. We load the study into RBI software so risk and plans update after every inspection."
+      }
+    ],
+    "insight": "risk",
+    "origin": "prototype-nov-2026",
+    "review": {
+      "status": "draft",
+      "reviewer": "Eng. Ahmed El Gendy"
+    }
+  },
+  {
+    "slug": "fitness-for-service",
+    "line": "engineering",
+    "path": "/engineering/fitness-for-service/",
+    "name": "Fitness-for-service and advanced assessment",
+    "h1": "Fitness-for-service and advanced assessment",
+    "title": "Fitness-for-service and advanced assessment | Mithril",
+    "description": "Level 1 to Level 3 assessment of damaged equipment, including finite element analysis. Senior engineers in Egypt, working across the region.",
+    "primary_topic": "Fitness-for-service (FFS) assessment to API 579-1/ASME FFS-1, Level 1 to 3",
+    "summary": "Level 1 to Level 3 assessment of damaged equipment, including finite element analysis.",
+    "intro": "When inspection finds damage, the question is whether the equipment can keep running, for how long and at what pressure. We answer it by calculation, up to Level 3.",
+    "scope": [
+      {
+        "item": "General and local metal loss",
+        "detail": "Thickness averaging, remaining strength factor and rerating to API 579-1 Parts 4 and 5"
+      },
+      {
+        "item": "Pitting, blisters and laminations",
+        "detail": "Assessment of pitting, hydrogen blisters, HIC and SOHIC damage to Parts 6 and 7"
+      },
+      {
+        "item": "Crack-like flaws",
+        "detail": "Failure assessment diagram analysis to API 579-1 Part 9 and BS 7910, with fracture toughness estimation"
+      },
+      {
+        "item": "Distortion and dents",
+        "detail": "Weld misalignment, shell distortion, dents and gouges to Parts 8 and 12"
+      },
+      {
+        "item": "Creep and high temperature",
+        "detail": "Remaining creep life by Larson-Miller and Omega methods to Part 10 and API 530"
+      },
+      {
+        "item": "Fire damage and brittle fracture",
+        "detail": "Post-fire assessment to Part 11 and minimum allowable temperature screening to Part 3"
+      },
+      {
+        "item": "Finite element analysis",
+        "detail": "Elastic-plastic stress analysis, fatigue and local failure checks for Level 3 cases"
+      },
+      {
+        "item": "Remaining life and rerating",
+        "detail": "Corrosion rate, remaining life, reduced MAWP and inspection interval"
+      }
+    ],
+    "deliverables": [
+      "Fitness-for-service calculation report",
+      "Remaining life and rerating statement",
+      "Repair or run decision with conditions",
+      "Monitoring and re-inspection requirements"
+    ],
+    "standards": [
+      "API 579-1/ASME FFS-1",
+      "BS 7910",
+      "ASME VIII Div. 2 Part 5",
+      "API 530",
+      "ASME PCC-2",
+      "WRC 528"
+    ],
+    "faq": [
+      {
+        "q": "When is a Level 3 assessment needed?",
+        "a": "When Level 1 and 2 screening rules do not apply or fail: complex geometry, combined loads, severe local damage or crack growth. Level 3 uses detailed stress analysis."
+      },
+      {
+        "q": "Can damaged equipment stay in service?",
+        "a": "Often yes, with a calculated remaining life, a possible reduced pressure rating and defined monitoring. The assessment states the conditions."
+      }
+    ],
+    "insight": "defect",
+    "origin": "prototype-nov-2026",
+    "review": {
+      "status": "draft",
+      "reviewer": "Eng. Ahmed El Gendy"
+    }
+  },
+  {
+    "slug": "pipeline-integrity",
+    "line": "engineering",
+    "path": "/engineering/pipeline-integrity/",
+    "name": "Pipeline integrity management",
+    "h1": "Pipeline integrity management",
+    "title": "Pipeline integrity management | Mithril Engineering",
+    "description": "Inline inspection assessment, direct assessment and defect engineering for pipelines. Senior engineers in Egypt, working across the region.",
+    "primary_topic": "Pipeline integrity management, ILI data assessment, ECDA and defect assessment",
+    "summary": "Inline inspection assessment, direct assessment and defect engineering for pipelines.",
+    "intro": "Integrity management for transmission and gathering pipelines, piggable or not. We turn inspection data into repair, pressure and re-inspection decisions.",
+    "scope": [
+      {
+        "item": "Integrity management programme",
+        "detail": "Threat identification, risk assessment and baseline planning to API 1160 and ASME B31.8S"
+      },
+      {
+        "item": "Inline inspection",
+        "detail": "Tool selection, feasibility, vendor specification to API 1163, run supervision and data quality checks"
+      },
+      {
+        "item": "Defect assessment",
+        "detail": "Remaining strength by ASME B31G, modified B31G, RSTRENG and DNV-RP-F101; dents and cracks to API 579-1 and API 1183"
+      },
+      {
+        "item": "Direct assessment",
+        "detail": "External (ECDA), internal (ICDA) and stress corrosion cracking direct assessment for non-piggable lines"
+      },
+      {
+        "item": "Corrosion growth",
+        "detail": "Run-to-run comparison, growth rate modelling and probabilistic re-inspection intervals"
+      },
+      {
+        "item": "Pressure and repair",
+        "detail": "MAOP reconfirmation, pressure derating and repair method selection to ASME PCC-2 and API 1104"
+      },
+      {
+        "item": "Consequence areas",
+        "detail": "High consequence area identification, class location review and encroachment studies"
+      }
+    ],
+    "deliverables": [
+      "Pipeline integrity management plan",
+      "ILI assessment report with dig list",
+      "Remaining life and re-inspection interval",
+      "Repair specifications",
+      "Risk ranking of all segments"
+    ],
+    "standards": [
+      "API 1160",
+      "ASME B31.8S",
+      "ASME B31.4",
+      "ASME B31.8",
+      "ASME B31G",
+      "API 1163",
+      "DNV-RP-F101",
+      "AMPP SP0502",
+      "AMPP SP0206",
+      "API 1183"
+    ],
+    "faq": [
+      {
+        "q": "How do you assess a pipeline that cannot be pigged?",
+        "a": "By direct assessment: indirect surveys, modelling to find the most likely locations, then excavation and direct examination to confirm."
+      },
+      {
+        "q": "Which defects need immediate repair?",
+        "a": "Those whose calculated failure pressure falls below the required safety margin at operating pressure. The rest are scheduled by predicted growth."
+      }
+    ],
+    "insight": "defect",
+    "origin": "prototype-nov-2026",
+    "review": {
+      "status": "draft",
+      "reviewer": "Eng. Ahmed El Gendy"
+    }
+  },
+  {
+    "slug": "cathodic-protection",
+    "line": "engineering",
+    "path": "/engineering/cathodic-protection/",
+    "name": "Cathodic protection and interference",
+    "h1": "Cathodic protection and interference",
+    "title": "Cathodic protection and interference | Mithril Engineering",
+    "description": "Design, survey and interference mitigation by certified cathodic protection engineers. Senior engineers in Egypt, working across the region.",
+    "primary_topic": "Cathodic protection design, CIPS and DCVG surveys, AC interference mitigation",
+    "summary": "Design, survey and interference mitigation by certified cathodic protection engineers.",
+    "intro": "Protection systems for buried, submerged and reinforced concrete structures. Our sister company manufactures corrosion monitoring equipment, so we know the hardware as well as the theory.",
+    "scope": [
+      {
+        "item": "System design",
+        "detail": "Impressed current and galvanic design: current demand, anode ground bed sizing, attenuation and rectifier rating"
+      },
+      {
+        "item": "Field surveys",
+        "detail": "Close-interval potential, DCVG, ACVG, Pearson and soil resistivity surveys with IR-free measurement"
+      },
+      {
+        "item": "AC interference",
+        "detail": "Modelling of induced voltage from power lines, AC corrosion risk to ISO 18086 and mitigation by gradient control and decoupling"
+      },
+      {
+        "item": "DC stray current",
+        "detail": "Interference testing with foreign pipelines, rail and other systems, and bond design"
+      },
+      {
+        "item": "Marine and jetty structures",
+        "detail": "Piles, sheet walls and reinforced concrete decks, including retrofit of ageing systems"
+      },
+      {
+        "item": "Tanks and plant",
+        "detail": "Tank bottom protection to API 651, well casings and congested plant areas"
+      },
+      {
+        "item": "Remote monitoring",
+        "detail": "Specification of remote monitoring units, coupons and reference electrodes"
+      },
+      {
+        "item": "Audit and optimisation",
+        "detail": "System health review, rectifier adjustment and life extension of anode beds"
+      }
+    ],
+    "deliverables": [
+      "Design basis and calculations",
+      "Construction drawings and bill of materials",
+      "Survey report with defect and under-protection list",
+      "Interference study and mitigation design",
+      "Commissioning and monitoring procedures"
+    ],
+    "standards": [
+      "ISO 15589-1",
+      "ISO 15589-2",
+      "AMPP SP0169",
+      "AMPP SP0193",
+      "AMPP SP0177",
+      "ISO 18086",
+      "ISO 12696",
+      "API 651",
+      "DNV-RP-B401"
+    ],
+    "faq": [
+      {
+        "q": "What is the −850 mV criterion?",
+        "a": "A steel structure is taken as protected when its polarised potential is at least as negative as −850 mV against a copper/copper sulphate reference electrode."
+      },
+      {
+        "q": "Why does AC interference matter?",
+        "a": "Pipelines sharing a corridor with power lines can carry induced voltage that is a shock hazard and can cause AC corrosion at small coating defects, even with good cathodic protection."
+      }
+    ],
+    "insight": "cips",
+    "origin": "prototype-nov-2026",
+    "review": {
+      "status": "draft",
+      "reviewer": "Eng. Hossam Omar"
+    }
+  },
+  {
+    "slug": "corrosion-materials",
+    "line": "engineering",
+    "path": "/engineering/corrosion-materials/",
+    "name": "Corrosion engineering and materials",
+    "h1": "Corrosion engineering and materials",
+    "title": "Corrosion engineering and materials | Mithril Engineering",
+    "description": "Corrosion modelling, materials selection, sour service and failure analysis. Senior engineers in Egypt, working across the region.",
+    "primary_topic": "Corrosion engineering, materials selection and sour service to ISO 15156",
+    "summary": "Corrosion modelling, materials selection, sour service and failure analysis.",
+    "intro": "We predict how fast metal will be lost, choose materials that will last, and find out why the ones that failed did.",
+    "scope": [
+      {
+        "item": "Corrosion rate prediction",
+        "detail": "CO2 and H2S corrosion modelling by de Waard-Milliams and NORSOK M-506 type methods, with flow regime effects"
+      },
+      {
+        "item": "Materials selection",
+        "detail": "Materials selection reports and diagrams for new projects and upgrades, with life-cycle cost comparison"
+      },
+      {
+        "item": "Sour service",
+        "detail": "Qualification of materials to NACE MR0175/ISO 15156 and MR0103, HIC and SSC risk review"
+      },
+      {
+        "item": "Internal corrosion monitoring",
+        "detail": "Design of coupon, ER and LPR probe programmes, access fitting locations and data interpretation"
+      },
+      {
+        "item": "Chemical treatment",
+        "detail": "Inhibitor, biocide and scavenger programme review, with performance KPIs"
+      },
+      {
+        "item": "Corrosion under insulation",
+        "detail": "Risk ranking and inspection strategy to API 583"
+      },
+      {
+        "item": "Failure analysis",
+        "detail": "Metallurgical root cause investigation with laboratory partners"
+      },
+      {
+        "item": "Material upgrade studies",
+        "detail": "Cladding, overlay and alloy upgrade justification for severe services"
+      }
+    ],
+    "deliverables": [
+      "Corrosion management strategy",
+      "Materials selection report",
+      "Corrosion monitoring design",
+      "Failure analysis report",
+      "Corrosion control matrix and KPIs"
+    ],
+    "standards": [
+      "NACE MR0175/ISO 15156",
+      "NACE MR0103/ISO 17945",
+      "NORSOK M-001",
+      "NORSOK M-506",
+      "API 571",
+      "API 583",
+      "ISO 21457",
+      "AMPP SP0775"
+    ],
+    "faq": [
+      {
+        "q": "What is sour service?",
+        "a": "Service containing enough H2S to cause sulphide stress cracking or hydrogen-induced cracking. Materials must meet ISO 15156 limits on hardness, chemistry and condition."
+      },
+      {
+        "q": "How is internal corrosion monitored?",
+        "a": "By weight-loss coupons and electrical resistance or linear polarisation probes at representative locations, trended against process changes and chemical dosing."
+      }
+    ],
+    "insight": null,
+    "origin": "prototype-nov-2026",
+    "review": {
+      "status": "draft",
+      "reviewer": "Eng. Hossam Omar"
+    }
+  },
+  {
+    "slug": "tank-integrity",
+    "line": "engineering",
+    "path": "/engineering/tank-integrity/",
+    "name": "Storage tank integrity",
+    "h1": "Storage tank integrity",
+    "title": "Storage tank integrity | Mithril Engineering",
+    "description": "API 653 assessment, settlement analysis and risk-based intervals for tanks. Senior engineers in Egypt, working across the region.",
+    "primary_topic": "Storage tank integrity, API 653 assessment and tank RBI",
+    "summary": "API 653 assessment, settlement analysis and risk-based intervals for tanks.",
+    "intro": "Assessment, repair engineering and inspection planning for atmospheric and low-pressure storage tanks.",
+    "scope": [
+      {
+        "item": "Suitability for service",
+        "detail": "Shell, bottom and roof evaluation to API 653, minimum thickness and remaining life"
+      },
+      {
+        "item": "Settlement analysis",
+        "detail": "Edge, planar and differential settlement evaluation to API 653 Annex B"
+      },
+      {
+        "item": "Tank RBI",
+        "detail": "Risk-based internal inspection intervals to API 653 and API 581, with bottom corrosion rate from floor scan data"
+      },
+      {
+        "item": "Floor scan interpretation",
+        "detail": "Review of MFL and ultrasonic floor data, repair mapping and patch plate rules"
+      },
+      {
+        "item": "Repair and alteration",
+        "detail": "Engineering for bottom replacement, shell inserts, nozzle additions and hydrotest exemption"
+      },
+      {
+        "item": "Bottom protection",
+        "detail": "Cathodic protection and release prevention barrier design to API 651 and API 652"
+      },
+      {
+        "item": "Floating roofs and seals",
+        "detail": "Roof, seal and drain condition assessment, and rim fire risk review"
+      }
+    ],
+    "deliverables": [
+      "API 653 evaluation report",
+      "Settlement assessment",
+      "Next inspection date justification",
+      "Repair scope and drawings",
+      "Tank farm risk ranking"
+    ],
+    "standards": [
+      "API 653",
+      "API 650",
+      "API 620",
+      "API 575",
+      "API 581",
+      "API 651",
+      "API 652",
+      "EEMUA 159"
+    ],
+    "faq": [
+      {
+        "q": "Can the internal inspection interval of a tank be extended?",
+        "a": "Yes, where measured bottom corrosion rates, a release prevention barrier or a risk-based assessment support it under API 653."
+      },
+      {
+        "q": "When is tank settlement a problem?",
+        "a": "When out-of-plane or edge settlement exceeds the API 653 Annex B limits, which puts the shell-to-bottom joint and floating roof at risk."
+      }
+    ],
+    "insight": null,
+    "origin": "prototype-nov-2026",
+    "review": {
+      "status": "draft",
+      "reviewer": "Eng. Ahmed El Gendy"
+    }
+  },
+  {
+    "slug": "inspection-ndt",
+    "line": "engineering",
+    "path": "/engineering/inspection-ndt/",
+    "name": "Inspection engineering and advanced NDT",
+    "h1": "Inspection engineering and advanced NDT",
+    "title": "Inspection engineering and advanced NDT | Mithril",
+    "description": "Inspection schemes and advanced techniques, including long-range guided wave. Senior engineers in Egypt, working across the region.",
+    "primary_topic": "Inspection engineering and advanced NDT: LRUT guided wave, PAUT, TOFD, PEC",
+    "summary": "Inspection schemes and advanced techniques, including long-range guided wave.",
+    "intro": "We write the inspection scheme, select the technique that can find the damage, and interpret what comes back. Advanced methods are delivered with certified specialist partners.",
+    "scope": [
+      {
+        "item": "Written schemes of examination",
+        "detail": "Equipment-level schemes with damage mechanism, method, extent and acceptance criteria"
+      },
+      {
+        "item": "Long-range ultrasonic testing",
+        "detail": "Guided wave screening of buried, insulated and road-crossing piping to ISO 18211"
+      },
+      {
+        "item": "Phased array and TOFD",
+        "detail": "Weld and corrosion mapping in lieu of radiography, to ASME V and ISO 13588"
+      },
+      {
+        "item": "Pulsed eddy current",
+        "detail": "Wall loss screening through insulation and fireproofing for CUI programmes"
+      },
+      {
+        "item": "Non-intrusive inspection",
+        "detail": "Justification and planning of vessel inspection without entry, to DNV-RP-G103"
+      },
+      {
+        "item": "Inspection data management",
+        "detail": "Thickness data analysis, corrosion rate statistics and retirement dates"
+      },
+      {
+        "item": "Vendor and quality surveillance",
+        "detail": "Source inspection and third-party review with international certification bodies"
+      }
+    ],
+    "deliverables": [
+      "Written schemes of examination",
+      "Technique selection and procedure review",
+      "Inspection reports with fitness assessment",
+      "Thickness and corrosion rate database",
+      "Anomaly register with actions"
+    ],
+    "standards": [
+      "API 510",
+      "API 570",
+      "API 653",
+      "ISO 18211",
+      "ASME V",
+      "ISO 13588",
+      "DNV-RP-G103",
+      "ISO 9712",
+      "ISO 17020"
+    ],
+    "faq": [
+      {
+        "q": "What is long-range ultrasonic testing?",
+        "a": "A guided wave method that screens tens of metres of pipe from one sensor ring. It finds wall loss in places normal inspection cannot reach, such as buried or sleeved crossings."
+      },
+      {
+        "q": "Can a vessel be inspected without entering it?",
+        "a": "Often yes. A non-intrusive inspection assessment shows whether external techniques can give the same confidence as an internal inspection."
+      }
+    ],
+    "insight": null,
+    "origin": "prototype-nov-2026",
+    "review": {
+      "status": "draft",
+      "reviewer": "Eng. Ahmed El Gendy"
+    }
+  },
+  {
+    "slug": "process-safety-risk",
+    "line": "engineering",
+    "path": "/engineering/process-safety-risk/",
+    "name": "Process safety management and HAZOP",
+    "h1": "Process safety management and HAZOP",
+    "title": "Process safety management and HAZOP | Mithril Engineering",
+    "description": "PSM frameworks, HAZID, HAZOP and LOPA for major accident hazards. Senior engineers in Egypt, working across the region.",
+    "primary_topic": "Process safety management: HAZOP, LOPA, QRA and consequence modelling",
+    "summary": "PSM frameworks, HAZID, HAZOP and LOPA for major accident hazards.",
+    "intro": "Process safety management and the hazard studies behind it, from first hazard identification to quantified risk and a defensible ALARP case.",
+    "scope": [
+      {
+        "item": "Hazard identification",
+        "detail": "HAZID, ENVID and What-If studies at concept and design stages"
+      },
+      {
+        "item": "HAZOP",
+        "detail": "Chaired studies to IEC 61882 for new designs, modifications and periodic revalidation"
+      },
+      {
+        "item": "Layer of protection analysis",
+        "detail": "LOPA to IEC 61511 and CCPS practice, with independent protection layer validation"
+      },
+      {
+        "item": "Quantitative risk assessment",
+        "detail": "Frequency analysis, individual and societal risk, and comparison with tolerability criteria"
+      },
+      {
+        "item": "Consequence modelling",
+        "detail": "Dispersion, jet and pool fire, BLEVE and vapour cloud explosion modelling"
+      },
+      {
+        "item": "Fire and explosion risk",
+        "detail": "FERA, facility siting to API 752 and 753, and escape, evacuation and rescue analysis"
+      },
+      {
+        "item": "Bow-tie and ALARP",
+        "detail": "Major accident hazard bow-ties and ALARP demonstration"
+      },
+      {
+        "item": "PSM framework and audit",
+        "detail": "Element-by-element system build and audit against CCPS risk-based process safety and OSHA 1910.119"
+      }
+    ],
+    "deliverables": [
+      "HAZOP and LOPA reports with action register",
+      "QRA report with risk contours",
+      "Bow-tie register",
+      "Process safety management manual",
+      "Audit report and improvement plan"
+    ],
+    "standards": [
+      "IEC 61882",
+      "IEC 61511",
+      "CCPS RBPS",
+      "OSHA 1910.119",
+      "API 752",
+      "API 753",
+      "API RP 754",
+      "ISO 17776",
+      "ISO 31000"
+    ],
+    "faq": [
+      {
+        "q": "What is the difference between HAZOP and LOPA?",
+        "a": "HAZOP finds how a process can deviate and what could follow. LOPA takes the serious scenarios and checks, semi-quantitatively, whether the protection layers are enough."
+      },
+      {
+        "q": "When is a QRA required?",
+        "a": "When the consequences are severe enough that risk must be quantified against tolerability criteria: land-use planning, facility siting or a safety case."
+      }
+    ],
+    "insight": "lopa",
+    "origin": "prototype-nov-2026",
+    "review": {
+      "status": "draft",
+      "reviewer": "Eng. Moataz Nour"
+    }
+  },
+  {
+    "slug": "bowtie-analysis",
+    "line": "engineering",
+    "path": "/engineering/bowtie-analysis/",
+    "name": "Bow-tie analysis",
+    "h1": "Bow-tie analysis",
+    "title": "Bow-tie analysis | Mithril Engineering",
+    "description": "Every route to a major accident, and every barrier on it, in one model. Senior engineers in Egypt, working across the region.",
+    "primary_topic": "Bow-tie analysis and major accident hazard barrier modelling",
+    "summary": "Every route to a major accident, and every barrier on it, in one model.",
+    "intro": "Bow-ties turn a hazard study into something managers and operators can use. We build them to the CCPS and Energy Institute method and tie every barrier to an owner, a task and a performance standard.",
+    "scope": [
+      {
+        "item": "Hazard and top event definition",
+        "detail": "Major accident hazards screened from HAZID and HAZOP, with one clear loss-of-control event per bow-tie"
+      },
+      {
+        "item": "Threats and consequences",
+        "detail": "Credible, specific causes and outcomes, with severity ranking"
+      },
+      {
+        "item": "Barrier validation",
+        "detail": "Each barrier tested as effective, independent and auditable; safeguards that fail the test are reclassified"
+      },
+      {
+        "item": "Degradation factors",
+        "detail": "Conditions that defeat a barrier, and the controls that manage them"
+      },
+      {
+        "item": "Barrier ownership",
+        "detail": "Each barrier linked to safety-critical elements, critical tasks, procedures and accountable roles"
+      },
+      {
+        "item": "Quantified bow-ties",
+        "detail": "Barrier failure probabilities and LOPA-linked frequency estimates where the decision needs numbers"
+      },
+      {
+        "item": "Operational use",
+        "detail": "Bow-ties connected to live barrier status, audits and incident investigation"
+      }
+    ],
+    "deliverables": [
+      "Bow-tie register for all major accident hazards",
+      "Barrier and degradation control register",
+      "Critical task and SCE linkage",
+      "Workshop records",
+      "Barrier health model inputs"
+    ],
+    "standards": [
+      "CCPS/EI Bow Ties in Risk Management",
+      "ISO 17776",
+      "IEC 31010",
+      "IOGP 544",
+      "IOGP 415"
+    ],
+    "faq": [
+      {
+        "q": "What is a bow-tie?",
+        "a": "A diagram with a top event in the centre, its causes on the left and its consequences on the right, with the barriers that prevent or limit each path drawn on the lines."
+      },
+      {
+        "q": "How is a bow-tie different from a HAZOP?",
+        "a": "A HAZOP finds deviations line by line. A bow-tie shows the complete barrier picture for one major hazard, so people can see what they must keep working."
+      }
+    ],
+    "insight": "bowtie",
+    "origin": "prototype-nov-2026",
+    "review": {
+      "status": "draft",
+      "reviewer": "Eng. Moataz Nour"
+    }
+  },
+  {
+    "slug": "qra-consequence-modelling",
+    "line": "engineering",
+    "path": "/engineering/qra-consequence-modelling/",
+    "name": "QRA and consequence modelling",
+    "h1": "QRA and consequence modelling",
+    "title": "QRA and consequence modelling | Mithril Engineering",
+    "description": "Quantified risk to people, with fire, explosion and toxic dispersion modelling. Senior engineers in Egypt, working across the region.",
+    "primary_topic": "Quantitative risk assessment (QRA) and fire, explosion and dispersion modelling",
+    "summary": "Quantified risk to people, with fire, explosion and toxic dispersion modelling.",
+    "intro": "Quantitative risk assessment answers the questions regulators, insurers and boards ask: who is at risk, how much, and what would reduce it.",
+    "scope": [
+      {
+        "item": "Scenario development",
+        "detail": "Isolatable sections, release sizes and inventories from P&IDs and operating data"
+      },
+      {
+        "item": "Frequency analysis",
+        "detail": "Parts count with published leak frequency data, ignition probability models and event trees"
+      },
+      {
+        "item": "Consequence modelling",
+        "detail": "Gas dispersion, jet, pool and flash fire, vapour cloud explosion, BLEVE and toxic release"
+      },
+      {
+        "item": "Impact criteria",
+        "detail": "Thermal radiation, overpressure and toxic dose vulnerability for people and buildings"
+      },
+      {
+        "item": "Risk summation",
+        "detail": "Location-specific and individual risk, potential loss of life and F-N curves"
+      },
+      {
+        "item": "Risk criteria and ALARP",
+        "detail": "Comparison with tolerability limits and cost-benefit analysis of risk reduction options"
+      },
+      {
+        "item": "Land-use planning",
+        "detail": "Risk contours for separation distances, site selection and encroachment"
+      },
+      {
+        "item": "Sensitivity",
+        "detail": "Effect of design options, isolation, blowdown and manning on the result"
+      }
+    ],
+    "deliverables": [
+      "QRA report",
+      "Risk contours and F-N curves",
+      "Consequence model results",
+      "Ranked risk reduction measures with cost-benefit",
+      "Assumptions register"
+    ],
+    "standards": [
+      "IOGP 434",
+      "CCPS CPQRA guidelines",
+      "TNO Purple Book",
+      "TNO Yellow Book",
+      "ISO 17776",
+      "NORSOK Z-013",
+      "HSE R2P2"
+    ],
+    "faq": [
+      {
+        "q": "What does a QRA give that a HAZOP does not?",
+        "a": "Numbers. A QRA sums all release scenarios into risk to people at each location, so it can be compared with criteria and used to justify design choices."
+      },
+      {
+        "q": "What is a risk contour?",
+        "a": "A line on the site map joining points of equal individual risk per year, typically drawn at 10⁻⁴, 10⁻⁵ and 10⁻⁶."
+      }
+    ],
+    "insight": "contour",
+    "origin": "prototype-nov-2026",
+    "review": {
+      "status": "draft",
+      "reviewer": "Eng. Moataz Nour"
+    }
+  },
+  {
+    "slug": "fire-explosion-risk",
+    "line": "engineering",
+    "path": "/engineering/fire-explosion-risk/",
+    "name": "Fire and explosion risk and facility siting",
+    "h1": "Fire and explosion risk and facility siting",
+    "title": "Fire and explosion risk and facility siting | Mithril",
+    "description": "FERA, occupied building risk and escape, evacuation and rescue analysis. Senior engineers in Egypt, working across the region.",
+    "primary_topic": "Fire and explosion risk assessment (FERA) and facility siting to API 752",
+    "summary": "FERA, occupied building risk and escape, evacuation and rescue analysis.",
+    "intro": "We establish what fire and blast loads the site can produce, which buildings and systems would survive them, and what protection is worth installing.",
+    "scope": [
+      {
+        "item": "Fire risk analysis",
+        "detail": "Jet and pool fire scenarios, radiation contours and escalation potential"
+      },
+      {
+        "item": "Explosion risk analysis",
+        "detail": "Congested volume screening, overpressure and impulse prediction, and exceedance curves"
+      },
+      {
+        "item": "Facility siting",
+        "detail": "Occupied building risk assessment to API 752, 753 and 756, with building damage levels"
+      },
+      {
+        "item": "Blast design basis",
+        "detail": "Design accidental loads for new and upgraded buildings"
+      },
+      {
+        "item": "Fire protection adequacy",
+        "detail": "Passive fireproofing zones to API 2218, firewater demand and active system coverage"
+      },
+      {
+        "item": "Escape, evacuation and rescue",
+        "detail": "EERA of routes, muster areas and means of evacuation"
+      },
+      {
+        "item": "Emergency systems survivability",
+        "detail": "ESSA of shutdown, blowdown, detection and communication systems"
+      },
+      {
+        "item": "Smoke and gas ingress",
+        "detail": "Impairment of control rooms and temporary refuge"
+      }
+    ],
+    "deliverables": [
+      "FERA report",
+      "Facility siting study",
+      "Design accidental load specification",
+      "Fire protection gap list",
+      "EERA and ESSA reports"
+    ],
+    "standards": [
+      "API 752",
+      "API 753",
+      "API 756",
+      "API 2218",
+      "API 2030",
+      "ISO 13702",
+      "NFPA 15",
+      "NFPA 30",
+      "NORSOK S-001"
+    ],
+    "faq": [
+      {
+        "q": "What is a facility siting study?",
+        "a": "An assessment of the fire, explosion and toxic risk to people in occupied buildings, used to decide whether a building must be moved, upgraded or vacated."
+      },
+      {
+        "q": "When is a FERA needed?",
+        "a": "For new designs, major modifications, and existing sites with occupied buildings close to process units."
+      }
+    ],
+    "insight": "contour",
+    "origin": "prototype-nov-2026",
+    "review": {
+      "status": "draft",
+      "reviewer": "Eng. Moataz Nour"
+    }
+  },
+  {
+    "slug": "safety-case",
+    "line": "engineering",
+    "path": "/engineering/safety-case/",
+    "name": "Safety case and ALARP demonstration",
+    "h1": "Safety case and ALARP demonstration",
+    "title": "Safety case and ALARP demonstration | Mithril Engineering",
+    "description": "The documented case that major accident risks are controlled and as low as reasonably practicable. Senior engineers in Egypt, working across the region.",
+    "primary_topic": "Safety case, HSE case and ALARP demonstration for major accident hazards",
+    "summary": "The documented case that major accident risks are controlled and as low as reasonably practicable.",
+    "intro": "A safety case brings every study together into one argument that the facility is safe to operate. We write it, defend it and keep it live.",
+    "scope": [
+      {
+        "item": "Major accident hazard register",
+        "detail": "Systematic identification and ranking across the facility life cycle"
+      },
+      {
+        "item": "Formal safety assessment",
+        "detail": "HAZID, HAZOP, bow-tie, QRA, FERA and EERA integrated into one risk picture"
+      },
+      {
+        "item": "ALARP demonstration",
+        "detail": "Option identification, qualitative argument and cost-benefit analysis for each major hazard"
+      },
+      {
+        "item": "Safety-critical elements",
+        "detail": "SCE register, performance standards and verification scheme"
+      },
+      {
+        "item": "Management system description",
+        "detail": "How the organisation controls the risks in practice"
+      },
+      {
+        "item": "Remedial action plan",
+        "detail": "Tracked actions with owners and dates"
+      },
+      {
+        "item": "Review support",
+        "detail": "Preparation for regulator, lender and third-party review with international certification bodies"
+      }
+    ],
+    "deliverables": [
+      "Safety case or HSE case document",
+      "ALARP demonstration register",
+      "Formal safety assessment summary",
+      "SCE and performance standard set",
+      "Remedial action plan"
+    ],
+    "standards": [
+      "ISO 17776",
+      "IOGP 510",
+      "Seveso III Directive",
+      "COMAH",
+      "HSE R2P2",
+      "IADC HSE case guidelines"
+    ],
+    "faq": [
+      {
+        "q": "What is ALARP?",
+        "a": "As low as reasonably practicable. A risk is ALARP when the cost of further reduction would be grossly disproportionate to the benefit."
+      },
+      {
+        "q": "Who needs a safety case?",
+        "a": "Operators of major hazard facilities whose regulator, shareholders, lenders or insurers require a documented demonstration of risk control."
+      }
+    ],
+    "insight": "bowtie",
+    "origin": "prototype-nov-2026",
+    "review": {
+      "status": "draft",
+      "reviewer": "Eng. Moataz Nour"
+    }
+  },
+  {
+    "slug": "ram-study",
+    "line": "engineering",
+    "path": "/engineering/ram-study/",
+    "name": "RAM and production availability studies",
+    "h1": "RAM and production availability studies",
+    "title": "RAM and production availability studies | Mithril",
+    "description": "Monte Carlo simulation of plant availability and deferred production. Senior engineers in Egypt, working across the region.",
+    "primary_topic": "RAM study and production availability modelling to ISO 20815",
+    "summary": "Monte Carlo simulation of plant availability and deferred production.",
+    "intro": "A RAM study tells you how much the plant will really produce, where the losses come from and which investment buys the most uptime.",
+    "scope": [
+      {
+        "item": "System definition",
+        "detail": "Reliability block diagrams from PFDs, with capacity, redundancy and bypass logic"
+      },
+      {
+        "item": "Reliability data",
+        "detail": "Failure and repair data from OREDA, ISO 14224 sources and your own history"
+      },
+      {
+        "item": "Simulation",
+        "detail": "Monte Carlo life-cycle simulation with failures, repairs, planned shutdowns and ramp-up"
+      },
+      {
+        "item": "Production availability",
+        "detail": "Availability, production efficiency and deferred production by cause"
+      },
+      {
+        "item": "Criticality ranking",
+        "detail": "Contribution of each unit and equipment item to losses"
+      },
+      {
+        "item": "Sensitivity cases",
+        "detail": "Sparing, redundancy, storage, maintenance strategy and logistics delay"
+      },
+      {
+        "item": "Spares and resources",
+        "detail": "Stock-out risk and maintenance crew constraints"
+      },
+      {
+        "item": "Economic evaluation",
+        "detail": "Net present value of each improvement option"
+      }
+    ],
+    "deliverables": [
+      "RAM model",
+      "Production availability forecast",
+      "Loss contributor ranking",
+      "Sensitivity and option evaluation",
+      "Sparing recommendations"
+    ],
+    "standards": [
+      "ISO 20815",
+      "IEC 61078",
+      "IEC 60300-3-1",
+      "ISO 14224",
+      "NORSOK Z-016",
+      "OREDA"
+    ],
+    "faq": [
+      {
+        "q": "When should a RAM study be done?",
+        "a": "At design, to size redundancy and storage, and in operation, to target the equipment that costs the most production."
+      },
+      {
+        "q": "What data does it need?",
+        "a": "Process flow diagrams, equipment lists and failure and repair data. Where your own data is thin, we use industry databases."
+      }
+    ],
+    "insight": "pf",
+    "origin": "prototype-nov-2026",
+    "review": {
+      "status": "draft",
+      "reviewer": "Eng. Amr Salah"
+    }
+  },
+  {
+    "slug": "relief-flare-studies",
+    "line": "engineering",
+    "path": "/engineering/relief-flare-studies/",
+    "name": "Relief, flare and blowdown studies",
+    "h1": "Relief, flare and blowdown studies",
+    "title": "Relief, flare and blowdown studies | Mithril Engineering",
+    "description": "Overpressure protection, flare network and depressuring analysis. Senior engineers in Egypt, working across the region.",
+    "primary_topic": "Relief, flare and blowdown studies to API 520 and API 521",
+    "summary": "Overpressure protection, flare network and depressuring analysis.",
+    "intro": "We check that the plant can relieve safely in every credible scenario, including the ones added by years of modifications.",
+    "scope": [
+      {
+        "item": "Overpressure scenarios",
+        "detail": "Systematic scenario identification for each protected system to API 521"
+      },
+      {
+        "item": "Relief device sizing",
+        "detail": "Sizing and selection to API 520, including two-phase and supercritical relief"
+      },
+      {
+        "item": "Inlet and outlet hydraulics",
+        "detail": "Inlet pressure loss, built-up backpressure and stability checks"
+      },
+      {
+        "item": "Flare network analysis",
+        "detail": "Header hydraulics, Mach number and backpressure for coincident relief cases"
+      },
+      {
+        "item": "Flare radiation and dispersion",
+        "detail": "Thermal radiation, noise and flame-out dispersion at grade and platforms"
+      },
+      {
+        "item": "Depressuring and blowdown",
+        "detail": "Blowdown rates, fire case survivability and minimum metal temperature"
+      },
+      {
+        "item": "Instrumented protection",
+        "detail": "Justification and integrity requirements for HIPPS in place of relief capacity"
+      },
+      {
+        "item": "Revalidation",
+        "detail": "Brownfield relief system revalidation after debottlenecking and modification"
+      }
+    ],
+    "deliverables": [
+      "Relief design basis and scenario register",
+      "Relief device calculation sheets",
+      "Flare network model and report",
+      "Blowdown study",
+      "Deficiency list with remedies"
+    ],
+    "standards": [
+      "API 520",
+      "API 521",
+      "API 526",
+      "API 537",
+      "API 2000",
+      "ISO 23251",
+      "ASME VIII",
+      "IEC 61511"
+    ],
+    "faq": [
+      {
+        "q": "Why revalidate an existing relief system?",
+        "a": "Modifications change relief loads. Many older plants have devices and flare headers that no longer match the units they protect."
+      },
+      {
+        "q": "What is a blowdown study?",
+        "a": "An analysis of emergency depressuring: how fast pressure falls, whether vessels survive a fire, and how cold the metal gets."
+      }
+    ],
+    "insight": null,
+    "origin": "prototype-nov-2026",
+    "review": {
+      "status": "draft",
+      "reviewer": "Eng. Moataz Nour"
+    }
+  },
+  {
+    "slug": "functional-safety-sil",
+    "line": "engineering",
+    "path": "/engineering/functional-safety-sil/",
+    "name": "Functional safety and SIL",
+    "h1": "Functional safety and SIL",
+    "title": "Functional safety and SIL | Mithril Engineering",
+    "description": "SIL determination, verification and the full safety instrumented system lifecycle. Senior engineers in Egypt, working across the region.",
+    "primary_topic": "Functional safety, SIL determination and SIL verification to IEC 61511",
+    "summary": "SIL determination, verification and the full safety instrumented system lifecycle.",
+    "intro": "We manage the safety instrumented system lifecycle to IEC 61511, from the first SIL target to proof testing in operation.",
+    "scope": [
+      {
+        "item": "SIL determination",
+        "detail": "SIL classification by LOPA or risk graph, with calibrated tolerable risk criteria"
+      },
+      {
+        "item": "Safety requirements specification",
+        "detail": "A complete SRS for each safety instrumented function"
+      },
+      {
+        "item": "SIL verification",
+        "detail": "PFDavg, architectural constraint and systematic capability checks, with reliability data justification"
+      },
+      {
+        "item": "Proof test design",
+        "detail": "Proof test procedures, coverage factors and optimised test intervals"
+      },
+      {
+        "item": "Functional safety assessment",
+        "detail": "Stage 1 to 5 assessments and functional safety audits"
+      },
+      {
+        "item": "Bypass and override management",
+        "detail": "Procedures and tracking for inhibits, bypasses and demand recording"
+      },
+      {
+        "item": "Alarm management",
+        "detail": "Alarm rationalisation and philosophy to ISA 18.2 and EEMUA 191"
+      }
+    ],
+    "deliverables": [
+      "SIL determination report",
+      "Safety requirements specification",
+      "SIL verification calculations",
+      "Proof test procedures",
+      "Functional safety management plan"
+    ],
+    "standards": [
+      "IEC 61511",
+      "IEC 61508",
+      "ISA 84",
+      "ISA TR84.00.02",
+      "ISA 18.2",
+      "EEMUA 191",
+      "API 556"
+    ],
+    "faq": [
+      {
+        "q": "What is SIL verification?",
+        "a": "A calculation showing that the designed function, with its sensors, logic solver and final elements, achieves the probability of failure on demand its target SIL requires."
+      },
+      {
+        "q": "How often must a safety function be proof tested?",
+        "a": "At the interval assumed in its SIL verification. We can often justify a longer interval by improving test coverage or architecture."
+      }
+    ],
+    "insight": "lopa",
+    "origin": "prototype-nov-2026",
+    "review": {
+      "status": "draft",
+      "reviewer": "Eng. Moataz Nour"
+    }
+  },
+  {
+    "slug": "barrier-management",
+    "line": "engineering",
+    "path": "/engineering/barrier-management/",
+    "name": "Barrier management and safety-critical elements",
+    "h1": "Barrier management and safety-critical elements",
+    "title": "Barrier management and safety-critical elements | Mithril",
+    "description": "Safety-critical elements, performance standards and live barrier assurance. Senior engineers in Egypt, working across the region.",
+    "primary_topic": "Safety-critical elements, performance standards and barrier management",
+    "summary": "Safety-critical elements, performance standards and live barrier assurance.",
+    "intro": "We identify the barriers that stand between a hazard and a major accident, define what each must do, and prove that it does.",
+    "scope": [
+      {
+        "item": "Safety-critical element identification",
+        "detail": "From major accident hazard bow-ties to an equipment-level SCE register"
+      },
+      {
+        "item": "Performance standards",
+        "detail": "Functionality, availability, reliability, survivability and interdependency criteria for each SCE"
+      },
+      {
+        "item": "Assurance",
+        "detail": "Maintenance, inspection and test routines mapped to each performance standard in the CMMS"
+      },
+      {
+        "item": "Verification",
+        "detail": "Independent verification schemes and sampling plans"
+      },
+      {
+        "item": "Deferral and impairment",
+        "detail": "Risk-assessed deferral, operational risk assessment and cumulative risk rules"
+      },
+      {
+        "item": "Barrier health reporting",
+        "detail": "Live barrier status built from test results, defects and overrides, not from work-order ageing"
+      }
+    ],
+    "deliverables": [
+      "SCE register",
+      "Performance standards",
+      "Assurance and verification scheme",
+      "Barrier health model and dashboard specification"
+    ],
+    "standards": [
+      "Energy Institute SCE guidance",
+      "IOGP 415",
+      "IOGP 544",
+      "CCPS bow-tie guidance",
+      "ISO 17776",
+      "NORSOK S-001"
+    ],
+    "faq": [
+      {
+        "q": "What is a performance standard?",
+        "a": "A statement of what a safety-critical element must achieve, in measurable terms, and how that is assured and verified through its life."
+      },
+      {
+        "q": "Is overdue maintenance the same as barrier health?",
+        "a": "No. Barrier health depends on whether the barrier would work on demand: test results, known defects, overrides and impairments."
+      }
+    ],
+    "insight": "barrier",
+    "origin": "prototype-nov-2026",
+    "review": {
+      "status": "draft",
+      "reviewer": "Eng. Moataz Nour"
+    }
+  },
+  {
+    "slug": "reliability-ram",
+    "line": "engineering",
+    "path": "/engineering/reliability-ram/",
+    "name": "Reliability engineering and RAM",
+    "h1": "Reliability engineering and RAM",
+    "title": "Reliability engineering and RAM | Mithril Engineering",
+    "description": "RCM, FMECA, RAM modelling and Weibull analysis. Senior engineers in Egypt, working across the region.",
+    "primary_topic": "Reliability engineering: RCM, FMECA, RAM modelling and Weibull analysis",
+    "summary": "RCM, FMECA, RAM modelling and Weibull analysis.",
+    "intro": "Reliability analysis that changes what the plant does: which failures to prevent, which to monitor and where redundancy pays.",
+    "scope": [
+      {
+        "item": "Reliability-centred maintenance",
+        "detail": "Function, failure mode and consequence analysis to SAE JA1011 and JA1012"
+      },
+      {
+        "item": "FMEA and FMECA",
+        "detail": "Failure mode, effect and criticality analysis to IEC 60812"
+      },
+      {
+        "item": "RAM modelling",
+        "detail": "Reliability block diagram and Monte Carlo simulation of production availability to ISO 20815"
+      },
+      {
+        "item": "Life data analysis",
+        "detail": "Weibull analysis of failure history, with censored data, to identify infant mortality, random and wear-out patterns"
+      },
+      {
+        "item": "Root cause analysis",
+        "detail": "Structured investigation of chronic and high-impact failures, with cause trees"
+      },
+      {
+        "item": "Bad actor programme",
+        "detail": "Ranking by cost, downtime and repeat failures, with elimination plans"
+      },
+      {
+        "item": "Spare parts optimisation",
+        "detail": "Criticality-based stocking, insurance spares justification and min-max setting"
+      },
+      {
+        "item": "Life-cycle costing",
+        "detail": "Repair-or-replace and redundancy decisions on net present cost"
+      }
+    ],
+    "deliverables": [
+      "RCM study and maintenance strategy",
+      "RAM model and availability forecast",
+      "Weibull and bad actor report",
+      "Root cause analysis reports",
+      "Spare parts recommendation"
+    ],
+    "standards": [
+      "SAE JA1011",
+      "SAE JA1012",
+      "IEC 60812",
+      "IEC 60300-3-11",
+      "ISO 14224",
+      "ISO 20815",
+      "IEC 61078",
+      "API 689"
+    ],
+    "faq": [
+      {
+        "q": "What is a RAM study?",
+        "a": "A simulation of plant availability from the reliability and repair time of each item. It shows where production losses come from and what an improvement is worth."
+      },
+      {
+        "q": "What does Weibull analysis tell you?",
+        "a": "Whether an item fails early, randomly or by wear-out. That decides whether time-based replacement makes sense at all."
+      }
+    ],
+    "insight": "pf",
+    "origin": "prototype-nov-2026",
+    "review": {
+      "status": "draft",
+      "reviewer": "Eng. Amr Salah"
+    }
+  },
+  {
+    "slug": "maintenance-sap-pm",
+    "line": "engineering",
+    "path": "/engineering/maintenance-sap-pm/",
+    "name": "Maintenance management and SAP PM",
+    "h1": "Maintenance management and SAP PM",
+    "title": "Maintenance management and SAP PM | Mithril Engineering",
+    "description": "Planning, scheduling, master data and CMMS optimisation. Senior engineers in Egypt, working across the region.",
+    "primary_topic": "Maintenance management, planning and scheduling, SAP PM and CMMS optimisation",
+    "summary": "Planning, scheduling, master data and CMMS optimisation.",
+    "intro": "We fix the maintenance process and the system behind it, so plans are executed and the data can be trusted.",
+    "scope": [
+      {
+        "item": "Maintenance assessment",
+        "detail": "Benchmark of work management, planning, scheduling and execution against good practice"
+      },
+      {
+        "item": "Asset hierarchy and master data",
+        "detail": "Functional locations, equipment classes and failure coding to ISO 14224"
+      },
+      {
+        "item": "Planning and scheduling",
+        "detail": "Work identification, job plans, weekly scheduling and backlog management"
+      },
+      {
+        "item": "Preventive maintenance optimisation",
+        "detail": "Removal of low-value tasks and alignment of intervals with failure behaviour"
+      },
+      {
+        "item": "SAP PM and CMMS configuration",
+        "detail": "Task lists, maintenance plans, notifications and catalogue profiles, set up and cleaned"
+      },
+      {
+        "item": "KPIs and reporting",
+        "detail": "Schedule compliance, PM compliance, backlog, MTBF and cost reporting"
+      },
+      {
+        "item": "Inventory and materials",
+        "detail": "MRO stock analysis, obsolescence and bill of materials build"
+      }
+    ],
+    "deliverables": [
+      "Maintenance improvement roadmap",
+      "ISO 14224 asset hierarchy and coding",
+      "Optimised PM programme",
+      "Planning and scheduling procedures",
+      "KPI dashboard"
+    ],
+    "standards": [
+      "ISO 14224",
+      "ISO 55001",
+      "EN 13306",
+      "EN 15341",
+      "SMRP best practices"
+    ],
+    "faq": [
+      {
+        "q": "Can you clean up existing SAP PM data?",
+        "a": "Yes. We restructure hierarchies, standardise equipment and failure coding and rebuild maintenance plans, then migrate the result back."
+      },
+      {
+        "q": "What is PM optimisation?",
+        "a": "A review of every preventive task against the failure it is meant to prevent. Tasks that prevent nothing are removed; the rest get the right interval."
+      }
+    ],
+    "insight": null,
+    "origin": "prototype-nov-2026",
+    "review": {
+      "status": "draft",
+      "reviewer": "Eng. Abdulrahman El Attar"
+    }
+  },
+  {
+    "slug": "turnarounds",
+    "line": "engineering",
+    "path": "/engineering/turnarounds/",
+    "name": "Turnarounds and shutdowns",
+    "h1": "Turnarounds and shutdowns",
+    "title": "Turnarounds and shutdowns | Mithril Engineering",
+    "description": "Interval justification, scope challenge, planning and readiness. Senior engineers in Egypt, working across the region.",
+    "primary_topic": "Turnaround and shutdown planning, scope challenge and interval extension",
+    "summary": "Interval justification, scope challenge, planning and readiness.",
+    "intro": "Strategy and planning from engineers who have run shutdowns, including moving plants away from time-based outages.",
+    "scope": [
+      {
+        "item": "Turnaround strategy",
+        "detail": "Long-range plan, interval justification from RBI and reliability data, and statutory review"
+      },
+      {
+        "item": "Scope challenge",
+        "detail": "Risk-based work-list review that removes work which does not need the shutdown"
+      },
+      {
+        "item": "Planning and scheduling",
+        "detail": "Work packs, critical path schedule, resource levelling and contracting strategy"
+      },
+      {
+        "item": "Readiness reviews",
+        "detail": "Gated reviews of scope, materials, contracts, safety and plans before execution"
+      },
+      {
+        "item": "Execution control",
+        "detail": "Progress measurement, emergent work control and daily critical path management"
+      },
+      {
+        "item": "Close-out",
+        "detail": "Post-turnaround review, lessons learned and updated equipment strategies"
+      }
+    ],
+    "deliverables": [
+      "Turnaround strategy and interval justification",
+      "Frozen, challenged work list",
+      "Integrated schedule and work packs",
+      "Readiness review reports",
+      "Close-out report"
+    ],
+    "standards": [
+      "API 510",
+      "API 570",
+      "API 580",
+      "ISO 55001",
+      "company turnaround standards"
+    ],
+    "faq": [
+      {
+        "q": "Can a plant extend its turnaround interval?",
+        "a": "Often, where equipment condition, RBI results and statutory rules support it. We build the technical justification."
+      },
+      {
+        "q": "What is scope challenge?",
+        "a": "A structured review of every work-list item against risk and need. It protects the duration and cost of the shutdown."
+      }
+    ],
+    "insight": "ta",
+    "origin": "prototype-nov-2026",
+    "review": {
+      "status": "draft",
+      "reviewer": "Eng. Abdulrahman El Attar"
+    }
+  },
+  {
+    "slug": "life-extension",
+    "line": "engineering",
+    "path": "/engineering/life-extension/",
+    "name": "Ageing assets and life extension",
+    "h1": "Ageing assets and life extension",
+    "title": "Ageing assets and life extension | Mithril Engineering",
+    "description": "Remaining life assessment and the case for operating beyond design life. Senior engineers in Egypt, working across the region.",
+    "primary_topic": "Ageing asset management, remaining life assessment and life extension",
+    "summary": "Remaining life assessment and the case for operating beyond design life.",
+    "intro": "Many facilities in the region are past their design life. We establish what condition they are really in and what it takes to keep operating them safely.",
+    "scope": [
+      {
+        "item": "Condition baseline",
+        "detail": "Structured review of design, operating and inspection history across all disciplines"
+      },
+      {
+        "item": "Remaining life assessment",
+        "detail": "Corrosion, fatigue and creep life for pressure equipment, piping, pipelines and structures"
+      },
+      {
+        "item": "Obsolescence review",
+        "detail": "Instrumentation, control and electrical systems that can no longer be supported"
+      },
+      {
+        "item": "Life extension case",
+        "detail": "Technical justification with the modifications, inspections and limits it depends on"
+      },
+      {
+        "item": "Investment planning",
+        "detail": "Risk-ranked repair, replace and upgrade plan with budget phasing"
+      },
+      {
+        "item": "Technical due diligence",
+        "detail": "Independent condition and risk review for acquisitions and handovers"
+      }
+    ],
+    "deliverables": [
+      "Asset condition report",
+      "Remaining life statement by system",
+      "Life extension justification",
+      "Ten-year investment plan"
+    ],
+    "standards": [
+      "API 579-1/ASME FFS-1",
+      "ISO 55001",
+      "NORSOK Y-002",
+      "NORSOK U-009",
+      "HSE KP4 ageing and life extension guidance"
+    ],
+    "faq": [
+      {
+        "q": "Can a facility run beyond its design life?",
+        "a": "Yes, if its actual condition is known, degradation is understood and the remaining life is demonstrated with defined controls."
+      },
+      {
+        "q": "What does technical due diligence cover?",
+        "a": "Integrity, process safety, reliability and maintenance condition, with the cost of bringing the asset to an acceptable standard."
+      }
+    ],
+    "insight": null,
+    "origin": "prototype-nov-2026",
+    "review": {
+      "status": "draft",
+      "reviewer": "Eng. Ahmed El Gendy"
+    }
+  },
+  {
+    "slug": "management-systems",
+    "line": "engineering",
+    "path": "/engineering/management-systems/",
+    "name": "Management systems and competency",
+    "h1": "Management systems and competency",
+    "title": "Management systems and competency | Mithril Engineering",
+    "description": "We build the operating system of a company from the bottom up. Senior engineers in Egypt, working across the region.",
+    "primary_topic": "Management systems, ISO 55001, operational readiness and competency assurance",
+    "summary": "We build the operating system of a company from the bottom up.",
+    "intro": "We build the organisation itself: the system, the documents and the competence of the people who run it. This is the base that engineering, software and AI stand on.",
+    "scope": [
+      {
+        "item": "Management system build",
+        "detail": "Complete asset integrity and process safety management systems, element by element"
+      },
+      {
+        "item": "Policies, procedures and standards",
+        "detail": "A controlled document hierarchy written for how your sites work"
+      },
+      {
+        "item": "ISO alignment",
+        "detail": "Readiness for ISO 55001, ISO 9001, ISO 45001 and ISO 14001"
+      },
+      {
+        "item": "Operational readiness",
+        "detail": "Readiness and assurance for new assets: organisation, procedures, spares and systems before start-up"
+      },
+      {
+        "item": "Competency assurance",
+        "detail": "Role profiles, competency frameworks and gap analysis"
+      },
+      {
+        "item": "Assessment at scale",
+        "detail": "Online examination of many candidates in parallel with our own assessment tool"
+      },
+      {
+        "item": "Organisation design",
+        "detail": "Roles, accountabilities and RACI for integrity and safety functions"
+      }
+    ],
+    "deliverables": [
+      "Management system manual and procedures",
+      "Competency framework and assessment results",
+      "Operational readiness plan",
+      "Audit protocol and first audit"
+    ],
+    "standards": [
+      "ISO 55001",
+      "ISO 9001",
+      "ISO 45001",
+      "ISO 14001",
+      "CCPS RBPS",
+      "Energy Institute PSM framework"
+    ],
+    "faq": [
+      {
+        "q": "Can you set up a management system for a new company?",
+        "a": "Yes. We build companies from the bottom up: governance, procedures, roles and competence, then the engineering and digital layers."
+      },
+      {
+        "q": "How do you assess competence at scale?",
+        "a": "With our own online tool, which examines many candidates in parallel against defined role requirements."
+      }
+    ],
+    "insight": "stack",
+    "origin": "prototype-nov-2026",
+    "review": {
+      "status": "draft",
+      "reviewer": "Eng. Abdulrahman El Attar"
+    }
+  },
+  {
+    "slug": "organisation-build",
+    "line": "transformation",
+    "path": "/transformation/organisation-build/",
+    "name": "Company and organisation build",
+    "h1": "Company and organisation build",
+    "title": "Company and organisation build | Mithril Engineering",
+    "description": "A whole operating company, set up from zero or rebuilt. For industrial companies in Egypt and the region.",
+    "primary_topic": "Operating company set-up, organisation design and operating model",
+    "summary": "A whole operating company, set up from zero or rebuilt.",
+    "intro": "New operators, joint ventures and restructured companies need everything at once. We build the organisation, its procedures and its systems in the right order.",
+    "scope": [
+      {
+        "item": "Operating model",
+        "detail": "How operations, maintenance, integrity, HSE, supply chain and finance work together"
+      },
+      {
+        "item": "Organisation design",
+        "detail": "Structure, roles, accountabilities and staffing levels"
+      },
+      {
+        "item": "Process and procedure library",
+        "detail": "Core business processes and controlled procedures for every department"
+      },
+      {
+        "item": "Governance",
+        "detail": "Delegation of authority, committees, reporting and performance management"
+      },
+      {
+        "item": "People",
+        "detail": "Competency frameworks, assessment, recruitment support and training"
+      },
+      {
+        "item": "Systems",
+        "detail": "Selection, configuration or build of the business systems the company runs on"
+      },
+      {
+        "item": "Start-up support",
+        "detail": "Our engineers work in line roles alongside your team until it is self-sufficient"
+      }
+    ],
+    "deliverables": [
+      "Operating model and organisation charts",
+      "Procedure library",
+      "Delegation of authority and KPI set",
+      "Competency framework",
+      "Systems in operation"
+    ],
+    "standards": [
+      "ISO 9001",
+      "ISO 55001",
+      "ISO 45001",
+      "ISO 14001"
+    ],
+    "faq": [
+      {
+        "q": "Do you only work on integrity and safety?",
+        "a": "No. We build complete operating organisations, including maintenance, materials and finance functions and the systems behind them."
+      },
+      {
+        "q": "Can you work with an existing company?",
+        "a": "Yes. Most engagements rebuild a working organisation without stopping it."
+      }
+    ],
+    "insight": "stack",
+    "origin": "prototype-nov-2026",
+    "review": {
+      "status": "draft",
+      "reviewer": "Eng. Abdulrahman El Attar"
+    }
+  },
+  {
+    "slug": "material-management",
+    "line": "transformation",
+    "path": "/transformation/material-management/",
+    "name": "Material and inventory management",
+    "h1": "Material and inventory management",
+    "title": "Material and inventory management | Mithril Engineering",
+    "description": "Catalogue, warehouse and stock control that maintenance can rely on. For industrial companies in Egypt and the region.",
+    "primary_topic": "Material management, MRO inventory optimisation and warehouse systems",
+    "summary": "Catalogue, warehouse and stock control that maintenance can rely on.",
+    "intro": "Spare parts tie up cash and still go missing when needed. We fix the catalogue, the process and the system.",
+    "scope": [
+      {
+        "item": "Material master",
+        "detail": "Catalogue cleansing, duplicate removal and standard descriptions and classification"
+      },
+      {
+        "item": "Stock policy",
+        "detail": "Criticality-based min-max, reorder points and insurance spares"
+      },
+      {
+        "item": "Warehouse process",
+        "detail": "Receiving, binning, issue, return and stock count procedures"
+      },
+      {
+        "item": "Stock analytics",
+        "detail": "Slow-moving, obsolete, surplus and stock-out analysis"
+      },
+      {
+        "item": "Maintenance link",
+        "detail": "Bills of materials and reservations tied to work orders"
+      },
+      {
+        "item": "Procurement tracking",
+        "detail": "Requisition to delivery visibility"
+      },
+      {
+        "item": "System delivery",
+        "detail": "Configuration of your ERP or delivery of our own material management system"
+      }
+    ],
+    "deliverables": [
+      "Clean material master",
+      "Stock policy by item",
+      "Warehouse procedures",
+      "Material management system in use",
+      "Inventory dashboard"
+    ],
+    "standards": [
+      "ISO 8000",
+      "ISO 14224",
+      "ISO 55001"
+    ],
+    "faq": [
+      {
+        "q": "Have you delivered a material management system?",
+        "a": "Yes, for field operations in Iraq, together with a maintenance dashboard."
+      },
+      {
+        "q": "Does this replace our ERP?",
+        "a": "Not necessarily. We either fix the materials module you have or deliver a focused system alongside it."
+      }
+    ],
+    "insight": null,
+    "origin": "prototype-nov-2026",
+    "review": {
+      "status": "draft",
+      "reviewer": "Eng. Abdulrahman El Attar"
+    }
+  },
+  {
+    "slug": "finance-systems",
+    "line": "transformation",
+    "path": "/transformation/finance-systems/",
+    "name": "Finance and cost control systems",
+    "h1": "Finance and cost control systems",
+    "title": "Finance and cost control systems | Mithril Engineering",
+    "description": "Budgets, approvals and cost reporting connected to the work that drives them. For industrial companies in Egypt and the region.",
+    "primary_topic": "Finance systems, budgeting and cost control for industrial operators",
+    "summary": "Budgets, approvals and cost reporting connected to the work that drives them.",
+    "intro": "Operating cost is decided in maintenance, materials and projects. We build finance systems that see the same data as the people spending the money.",
+    "scope": [
+      {
+        "item": "Budgeting",
+        "detail": "Operating and capital budget build-up by asset, department and activity"
+      },
+      {
+        "item": "Cost control",
+        "detail": "Commitment and actual tracking against budget, with variance analysis"
+      },
+      {
+        "item": "Expenditure approvals",
+        "detail": "Authorisation for expenditure workflow following your delegation of authority"
+      },
+      {
+        "item": "Cost allocation",
+        "detail": "Cost to asset, well, unit or project through a consistent structure"
+      },
+      {
+        "item": "Maintenance and inventory cost",
+        "detail": "Work-order and stock values reconciled with the ledger"
+      },
+      {
+        "item": "Management reporting",
+        "detail": "Dashboards for cost per unit, budget status and forecasts"
+      },
+      {
+        "item": "Integration",
+        "detail": "Exchange with your ERP and accounting system"
+      }
+    ],
+    "deliverables": [
+      "Cost control process and procedures",
+      "Approval workflows in use",
+      "Budget and cost dashboards",
+      "Integrated reporting"
+    ],
+    "standards": [
+      "Built around your chart of accounts and delegation of authority"
+    ],
+    "faq": [
+      {
+        "q": "Do you replace our accounting system?",
+        "a": "No. We build the budgeting, approval and reporting layer around it and connect the operational data."
+      },
+      {
+        "q": "Why would an engineering firm build finance systems?",
+        "a": "Because the costs originate in engineering decisions. Linking the two is where most savings are found."
+      }
+    ],
+    "insight": null,
+    "origin": "prototype-nov-2026",
+    "review": {
+      "status": "draft",
+      "reviewer": "Eng. Abdulrahman El Attar"
+    }
+  },
+  {
+    "slug": "process-digitalization",
+    "line": "transformation",
+    "path": "/transformation/process-digitalization/",
+    "name": "Business process digitalization",
+    "h1": "Business process digitalization",
+    "title": "Business process digitalization | Mithril Engineering",
+    "description": "Paper, email and spreadsheet processes replaced with working systems. For industrial companies in Egypt and the region.",
+    "primary_topic": "Business process digitalization and workflow automation for industry",
+    "summary": "Paper, email and spreadsheet processes replaced with working systems.",
+    "intro": "Any process that runs on paper forms and spreadsheets can be mapped, simplified and turned into a system your people use.",
+    "scope": [
+      {
+        "item": "Process mapping",
+        "detail": "As-is mapping with the people who do the work"
+      },
+      {
+        "item": "Simplification",
+        "detail": "Removal of duplicate steps and unclear approvals before anything is built"
+      },
+      {
+        "item": "Workflow systems",
+        "detail": "Requests, approvals, registers and trackers delivered as applications"
+      },
+      {
+        "item": "Electronic archiving",
+        "detail": "Controlled, searchable records in place of paper files"
+      },
+      {
+        "item": "Dashboards",
+        "detail": "Live status for managers from the same data"
+      },
+      {
+        "item": "Integration",
+        "detail": "Connection to ERP, CMMS and document systems"
+      }
+    ],
+    "deliverables": [
+      "Process maps",
+      "Working applications",
+      "Dashboards",
+      "User training"
+    ],
+    "standards": [
+      "ISO 9001",
+      "ISO 15489"
+    ],
+    "faq": [
+      {
+        "q": "Which processes do you digitalize?",
+        "a": "Any of them: maintenance, permits, change, procurement, HR, finance approvals and reporting."
+      },
+      {
+        "q": "How fast is it?",
+        "a": "A first process is usually live within weeks. Each one after that is faster."
+      }
+    ],
+    "insight": null,
+    "origin": "prototype-nov-2026",
+    "review": {
+      "status": "draft",
+      "reviewer": "Eng. Abdulrahman El Attar"
+    }
+  },
+  {
+    "slug": "ai-transformation",
+    "line": "ai",
+    "path": "/ai/ai-transformation/",
+    "name": "AI transformation strategy",
+    "h1": "AI transformation strategy",
+    "title": "AI transformation strategy | Mithril Engineering",
+    "description": "A roadmap from paper and spreadsheets to AI working on your own data. On your own servers, with engineers in control.",
+    "primary_topic": "AI transformation for oil, gas and industrial operators",
+    "summary": "A roadmap from paper and spreadsheets to AI working on your own data.",
+    "intro": "We lead the whole journey. Use cases are chosen for operating value, and each stage is built on records you can trust.",
+    "scope": [
+      {
+        "item": "AI readiness assessment",
+        "detail": "Scoring of data, systems, infrastructure and skills against target use cases"
+      },
+      {
+        "item": "Use case portfolio",
+        "detail": "Value and feasibility ranking, with a stage-gate from idea to production"
+      },
+      {
+        "item": "Target architecture",
+        "detail": "On-premises, hybrid or air-gapped reference architecture with security zones"
+      },
+      {
+        "item": "Roadmap and business case",
+        "detail": "Phased plan with cost, benefit and measurable outcomes per phase"
+      },
+      {
+        "item": "Governance",
+        "detail": "AI policy, risk assessment and controls aligned to ISO/IEC 42001 and the NIST AI Risk Management Framework"
+      },
+      {
+        "item": "Capability building",
+        "detail": "Training for engineers and managers, and an internal AI champion network"
+      }
+    ],
+    "deliverables": [
+      "AI readiness report",
+      "Ranked use case portfolio",
+      "Target architecture",
+      "Transformation roadmap and business case",
+      "AI governance framework"
+    ],
+    "standards": [
+      "ISO/IEC 42001",
+      "NIST AI RMF",
+      "ISO/IEC 27001",
+      "IEC 62443"
+    ],
+    "faq": [
+      {
+        "q": "Where should an industrial company start with AI?",
+        "a": "With its records. Clean, searchable inspection, maintenance and engineering data is the base for every later step."
+      },
+      {
+        "q": "How is Mithril different from an IT consultancy?",
+        "a": "We are engineers first. The people who build your AI have run plants and integrity programmes, so they know which answers matter and when one is wrong."
+      }
+    ],
+    "insight": "ladder",
+    "origin": "prototype-nov-2026",
+    "review": {
+      "status": "draft",
+      "reviewer": "Eng. Abdulrahman El Attar"
+    }
+  },
+  {
+    "slug": "forward-deployed-engineering",
+    "line": "ai",
+    "path": "/ai/forward-deployed-engineering/",
+    "name": "Forward deployed engineering",
+    "h1": "Forward deployed engineering",
+    "title": "Forward deployed engineering | Mithril Engineering",
+    "description": "Engineers inside your operation, building what it needs, measured on the outcome. On your own servers, with engineers in control.",
+    "primary_topic": "Forward deployed engineering for industrial digitalization",
+    "summary": "Engineers inside your operation, building what it needs, measured on the outcome.",
+    "intro": "Reports do not digitalize a company. People on the ground do. We place engineers inside your operation who understand both the plant and the software.",
+    "scope": [
+      {
+        "item": "On-site discovery",
+        "detail": "Interviews, shadowing and process mapping of how work is really done"
+      },
+      {
+        "item": "Outcome definition",
+        "detail": "Measurable targets agreed before build: hours saved, backlog cleared, a system in daily use"
+      },
+      {
+        "item": "Rapid product build",
+        "detail": "Working tools delivered in short cycles in front of their users"
+      },
+      {
+        "item": "Integration",
+        "detail": "Connection to SAP, CMMS, historians and document stores"
+      },
+      {
+        "item": "AI deployment",
+        "detail": "Local language models, document intelligence and agents inside your network"
+      },
+      {
+        "item": "Hand-over",
+        "detail": "Training, documentation and measurement of the result against the target"
+      }
+    ],
+    "deliverables": [
+      "Process and opportunity map",
+      "Working digital products",
+      "Deployed AI services",
+      "Outcome measurement report",
+      "Trained internal team"
+    ],
+    "standards": [
+      "Outcome-based commercial model"
+    ],
+    "faq": [
+      {
+        "q": "What does outcome basis mean?",
+        "a": "We agree a measurable result before we start, and our fee is tied to delivering it."
+      },
+      {
+        "q": "Who owns what you build?",
+        "a": "You do. The tools, the data and the models stay with you."
+      }
+    ],
+    "insight": null,
+    "origin": "prototype-nov-2026",
+    "review": {
+      "status": "draft",
+      "reviewer": "Eng. Abdulrahman El Attar"
+    }
+  },
+  {
+    "slug": "private-llm",
+    "line": "ai",
+    "path": "/ai/private-llm/",
+    "name": "Private language model deployment",
+    "h1": "Private language model deployment",
+    "title": "Private language model deployment | Mithril Engineering",
+    "description": "Language models on your own servers, including fully air-gapped sites. On your own servers, with engineers in control.",
+    "primary_topic": "Private LLM deployment on-premises and air-gapped for industry",
+    "summary": "Language models on your own servers, including fully air-gapped sites.",
+    "intro": "You get the capability of modern language models without your data leaving the building. We size, deploy, tune and evaluate them on your hardware.",
+    "scope": [
+      {
+        "item": "Model selection",
+        "detail": "Benchmarking of open-weight models on your own tasks, in English and Arabic"
+      },
+      {
+        "item": "Infrastructure sizing",
+        "detail": "GPU, memory and storage sizing for the user load, with quantisation options for smaller hardware"
+      },
+      {
+        "item": "Air-gapped deployment",
+        "detail": "Installation with no external connection, offline updates and reproducible builds"
+      },
+      {
+        "item": "Fine-tuning",
+        "detail": "Parameter-efficient tuning on your terminology, document styles and engineering tasks"
+      },
+      {
+        "item": "Evaluation",
+        "detail": "Task-specific test sets, accuracy and hallucination measurement before release"
+      },
+      {
+        "item": "Security and access",
+        "detail": "Role-based access, audit logging, prompt and output controls"
+      },
+      {
+        "item": "Operations",
+        "detail": "Monitoring, usage reporting and a model upgrade path"
+      }
+    ],
+    "deliverables": [
+      "Deployed model service on your servers",
+      "Evaluation report",
+      "Security and access design",
+      "Operating runbook",
+      "Administrator training"
+    ],
+    "standards": [
+      "ISO/IEC 27001",
+      "IEC 62443",
+      "ISO/IEC 42001",
+      "OWASP guidance for LLM applications"
+    ],
+    "faq": [
+      {
+        "q": "Can AI run without sending our data outside the company?",
+        "a": "Yes. The models run on your own servers, including sites with no internet connection."
+      },
+      {
+        "q": "What hardware is needed?",
+        "a": "It depends on the model and the number of users. We size it during assessment and can start small."
+      }
+    ],
+    "insight": "flow",
+    "origin": "prototype-nov-2026",
+    "review": {
+      "status": "draft",
+      "reviewer": "Eng. Abdulrahman El Attar"
+    }
+  },
+  {
+    "slug": "knowledge-rag",
+    "line": "ai",
+    "path": "/ai/knowledge-rag/",
+    "name": "Knowledge systems and electronic archiving",
+    "h1": "Knowledge systems and electronic archiving",
+    "title": "Knowledge systems and electronic archiving | Mithril",
+    "description": "Cited answers from your own procedures, reports and drawings. On your own servers, with engineers in control.",
+    "primary_topic": "RAG knowledge systems and electronic archiving for engineering documents",
+    "summary": "Cited answers from your own procedures, reports and drawings.",
+    "intro": "Decades of reports, procedures and correspondence become a system your engineers can question, with every answer traced to its source.",
+    "scope": [
+      {
+        "item": "Digitization",
+        "detail": "Scanning and OCR of paper archives, including Arabic and mixed-language documents"
+      },
+      {
+        "item": "Electronic archiving",
+        "detail": "Classification, metadata, retention rules and a searchable document register"
+      },
+      {
+        "item": "Retrieval pipeline",
+        "detail": "Document parsing, chunking, embedding and hybrid keyword and vector search with reranking"
+      },
+      {
+        "item": "Cited answers",
+        "detail": "Every answer links to the page it came from, and says when the archive has no answer"
+      },
+      {
+        "item": "Permissions",
+        "detail": "Document-level access control that follows your existing roles"
+      },
+      {
+        "item": "Evaluation",
+        "detail": "Retrieval and answer quality measured on real questions from your engineers"
+      },
+      {
+        "item": "Structured sources",
+        "detail": "Answers that combine documents with CMMS, inspection and process data"
+      }
+    ],
+    "deliverables": [
+      "Digitized, indexed archive",
+      "Question-answering service with citations",
+      "Evaluation report",
+      "Document governance procedures"
+    ],
+    "standards": [
+      "ISO 15489",
+      "ISO 30301",
+      "ISO/IEC 27001"
+    ],
+    "faq": [
+      {
+        "q": "What is RAG?",
+        "a": "Retrieval-augmented generation. The system first finds the relevant passages in your documents, then writes an answer from them and cites the source."
+      },
+      {
+        "q": "Can it handle Arabic documents?",
+        "a": "Yes. We handle Arabic, English and mixed documents, including scanned paper."
+      }
+    ],
+    "insight": "flow",
+    "origin": "prototype-nov-2026",
+    "review": {
+      "status": "draft",
+      "reviewer": "Eng. Abdulrahman El Attar"
+    }
+  },
+  {
+    "slug": "engineering-agents",
+    "line": "ai",
+    "path": "/ai/engineering-agents/",
+    "name": "Engineering AI agents",
+    "h1": "Engineering AI agents",
+    "title": "Engineering AI agents | Mithril Engineering",
+    "description": "Agents that do inspection, corrosion and reliability work under engineer control. On your own servers, with engineers in control.",
+    "primary_topic": "AI agents for inspection, corrosion, RBI and reliability engineering",
+    "summary": "Agents that do inspection, corrosion and reliability work under engineer control.",
+    "intro": "Agents that take on defined engineering tasks: reading the data, applying the method, drafting the output and showing their working for an engineer to approve.",
+    "scope": [
+      {
+        "item": "Inspection and RBI agent",
+        "detail": "Reads inspection reports, updates thickness data and corrosion rates and drafts risk and plan updates"
+      },
+      {
+        "item": "Corrosion agent",
+        "detail": "Reviews monitoring, process and chemical data against the corrosion control matrix and flags excursions"
+      },
+      {
+        "item": "Reliability agent",
+        "detail": "Classifies work-order text to ISO 14224 failure modes and surfaces bad actors"
+      },
+      {
+        "item": "Document drafting agents",
+        "detail": "First drafts of procedures, work packs and reports in your templates"
+      },
+      {
+        "item": "Tool integration",
+        "detail": "Agents call your calculation tools, databases and the AIPSM suite"
+      },
+      {
+        "item": "Human control",
+        "detail": "Approval steps, full audit trail and clear limits on what an agent may change"
+      },
+      {
+        "item": "Agent studio",
+        "detail": "Rapid build of new agents for your own workflows"
+      }
+    ],
+    "deliverables": [
+      "Deployed agents for agreed tasks",
+      "Validation results against engineer baseline",
+      "Audit and approval workflow",
+      "Agent operating procedures"
+    ],
+    "standards": [
+      "ISO/IEC 42001",
+      "NIST AI RMF",
+      "company engineering standards"
+    ],
+    "faq": [
+      {
+        "q": "Do agents replace engineers?",
+        "a": "No. They take the repetitive reading, checking and drafting. An engineer reviews and approves the result."
+      },
+      {
+        "q": "How do you know an agent is right?",
+        "a": "We validate each agent against work done by engineers before release, and it shows the data and method behind every output."
+      }
+    ],
+    "insight": null,
+    "origin": "prototype-nov-2026",
+    "review": {
+      "status": "draft",
+      "reviewer": "Eng. Abdulrahman El Attar"
+    }
+  },
+  {
+    "slug": "drawing-intelligence",
+    "line": "ai",
+    "path": "/ai/drawing-intelligence/",
+    "name": "Engineering drawing intelligence",
+    "h1": "Engineering drawing intelligence",
+    "title": "Engineering drawing intelligence | Mithril Engineering",
+    "description": "P&IDs and isometrics turned into structured, searchable data. On your own servers, with engineers in control.",
+    "primary_topic": "P&ID digitization and engineering drawing intelligence with AI",
+    "summary": "P&IDs and isometrics turned into structured, searchable data.",
+    "intro": "Most plants hold their design basis in scanned drawings. We turn them into data: tags, lines, connections and an asset register you can build on.",
+    "scope": [
+      {
+        "item": "P&ID digitization",
+        "detail": "Symbol detection, text recognition and line tracing on scanned and native drawings"
+      },
+      {
+        "item": "Tag extraction",
+        "detail": "Equipment, instrument, valve and line tags with attributes, to your numbering system"
+      },
+      {
+        "item": "Line list and asset register",
+        "detail": "Automatic build of line lists, equipment lists and a tagged asset hierarchy"
+      },
+      {
+        "item": "Connectivity",
+        "detail": "A graph of what is connected to what, for isolation planning and loop definition"
+      },
+      {
+        "item": "Circuitization support",
+        "detail": "Corrosion loop and inspection circuit mark-up for RBI studies"
+      },
+      {
+        "item": "Change detection",
+        "detail": "Comparison of drawing revisions and of drawings against the asset register"
+      }
+    ],
+    "deliverables": [
+      "Structured drawing database",
+      "Line list and equipment list",
+      "Asset hierarchy for CMMS loading",
+      "Discrepancy report"
+    ],
+    "standards": [
+      "ISO 10628",
+      "ISA 5.1",
+      "ISO 14224",
+      "ISO 15926 concepts"
+    ],
+    "faq": [
+      {
+        "q": "Can scanned paper P&IDs be digitized?",
+        "a": "Yes. Recognition works on scans. Quality depends on legibility, and an engineer checks the exceptions."
+      },
+      {
+        "q": "Why digitize drawings?",
+        "a": "A reliable asset register and line list is the starting point for RBI, maintenance and almost every digital system."
+      }
+    ],
+    "insight": null,
+    "origin": "prototype-nov-2026",
+    "review": {
+      "status": "draft",
+      "reviewer": "Eng. Abdulrahman El Attar"
+    }
+  },
+  {
+    "slug": "predictive-analytics",
+    "line": "ai",
+    "path": "/ai/predictive-analytics/",
+    "name": "Predictive analytics and machine learning",
+    "h1": "Predictive analytics and machine learning",
+    "title": "Predictive analytics and machine learning | Mithril",
+    "description": "Anomaly detection, failure prediction and corrosion rate forecasting. On your own servers, with engineers in control.",
+    "primary_topic": "Predictive maintenance, anomaly detection and machine learning for asset integrity",
+    "summary": "Anomaly detection, failure prediction and corrosion rate forecasting.",
+    "intro": "Models that find the early signal in your own data and tell you how long you have to act.",
+    "scope": [
+      {
+        "item": "Anomaly detection",
+        "detail": "Multivariate models on process and vibration data that flag abnormal behaviour early"
+      },
+      {
+        "item": "Failure prediction",
+        "detail": "Remaining useful life and failure probability models for rotating and static equipment"
+      },
+      {
+        "item": "Corrosion forecasting",
+        "detail": "Corrosion rate models from thickness, process and chemistry data"
+      },
+      {
+        "item": "Work-order text mining",
+        "detail": "Language models that structure free-text maintenance history"
+      },
+      {
+        "item": "Inspection data analytics",
+        "detail": "Statistical analysis of thickness and inline inspection data, with extreme value methods"
+      },
+      {
+        "item": "Model operations",
+        "detail": "Validation, drift monitoring and retraining on site"
+      }
+    ],
+    "deliverables": [
+      "Validated predictive models",
+      "Alerting integrated with your systems",
+      "Model performance report",
+      "Retraining procedure"
+    ],
+    "standards": [
+      "ISO 13374",
+      "ISO 17359",
+      "ISO 14224"
+    ],
+    "faq": [
+      {
+        "q": "How much data do predictive models need?",
+        "a": "Enough history to contain the behaviour you want to detect. We test feasibility on your data before committing to a model."
+      },
+      {
+        "q": "Is this the same as condition monitoring?",
+        "a": "It builds on it. Condition monitoring measures; predictive models combine many signals and estimate what happens next."
+      }
+    ],
+    "insight": "pf",
+    "origin": "prototype-nov-2026",
+    "review": {
+      "status": "draft",
+      "reviewer": "Eng. Abdulrahman El Attar"
+    }
+  },
+  {
+    "slug": "data-foundation",
+    "line": "ai",
+    "path": "/ai/data-foundation/",
+    "name": "Data foundation and integration",
+    "h1": "Data foundation and integration",
+    "title": "Data foundation and integration | Mithril Engineering",
+    "description": "Clean master data and connected systems, the base AI depends on. On your own servers, with engineers in control.",
+    "primary_topic": "Industrial data foundation, master data and SAP integration for AI",
+    "summary": "Clean master data and connected systems, the base AI depends on.",
+    "intro": "Most AI projects fail on data, not models. We build the asset data foundation and connect the systems that hold it.",
+    "scope": [
+      {
+        "item": "Data quality assessment",
+        "detail": "Completeness, consistency and accuracy scoring of asset, maintenance and inspection data"
+      },
+      {
+        "item": "Master data build",
+        "detail": "Asset hierarchy, equipment classes and failure coding to ISO 14224"
+      },
+      {
+        "item": "System integration",
+        "detail": "Connectors to SAP, CMMS, process historians, inspection databases and document stores"
+      },
+      {
+        "item": "Contextual asset model",
+        "detail": "One model linking each asset to its documents, history, risk and live data"
+      },
+      {
+        "item": "Data governance",
+        "detail": "Ownership, standards and change control for master data"
+      },
+      {
+        "item": "Migration",
+        "detail": "Cleansing and loading of legacy data into target systems"
+      }
+    ],
+    "deliverables": [
+      "Data quality report",
+      "Clean asset master data",
+      "Integrated data layer",
+      "Data governance procedures"
+    ],
+    "standards": [
+      "ISO 14224",
+      "ISO 8000",
+      "ISO 55001",
+      "ISO 15926 concepts"
+    ],
+    "faq": [
+      {
+        "q": "Why does AI need master data?",
+        "a": "A model can only connect a report, a work order and a sensor to the same pump if all three use the same asset identity."
+      },
+      {
+        "q": "Do we need a new platform?",
+        "a": "Usually not. We connect and clean what you have, and add only what is missing."
+      }
+    ],
+    "insight": "ladder",
+    "origin": "prototype-nov-2026",
+    "review": {
+      "status": "draft",
+      "reviewer": "Eng. Abdulrahman El Attar"
+    }
+  },
+  {
+    "slug": "aipsm-suite",
+    "line": "software",
+    "path": "/software/aipsm-suite/",
+    "name": "AIPSM suite",
+    "h1": "AIPSM suite",
+    "title": "AIPSM suite | Mithril Engineering",
+    "description": "The integrated platform: one asset model, many modules. Software by Mithril, installed on your own servers.",
+    "primary_topic": "AIPSM software suite for asset integrity and process safety management",
+    "summary": "The integrated platform: one asset model, many modules.",
+    "intro": "One platform for integrity, reliability, maintenance and safe work. Every module reads and writes the same asset model, so risk, work and permits stay consistent.",
+    "scope": [
+      {
+        "item": "Shared asset model",
+        "detail": "One hierarchy to ISO 14224 used by every module"
+      },
+      {
+        "item": "Deployment",
+        "detail": "On your servers, in a private cloud or fully air-gapped"
+      },
+      {
+        "item": "Integration",
+        "detail": "Two-way exchange with SAP PM and other CMMS, and document systems"
+      },
+      {
+        "item": "Access control",
+        "detail": "Role-based access, approval workflows and full audit trail"
+      },
+      {
+        "item": "Languages",
+        "detail": "English and Arabic interfaces"
+      },
+      {
+        "item": "AI ready",
+        "detail": "Built to connect to private language models and agents"
+      }
+    ],
+    "deliverables": [
+      "Asset performance",
+      "Risk-based inspection",
+      "Reliability and maintenance analytics",
+      "Turnaround planner",
+      "Electronic permit to work",
+      "Management of change",
+      "Barrier status",
+      "Competency assessment"
+    ],
+    "standards": [
+      "ISO 14224",
+      "ISO 55001",
+      "API 580",
+      "API 581",
+      "SAE JA1011",
+      "IEC 61511"
+    ],
+    "faq": [
+      {
+        "q": "Does the suite work without internet?",
+        "a": "Yes. It is designed to run on your own servers and can work fully air-gapped."
+      },
+      {
+        "q": "Does it replace SAP?",
+        "a": "No. It sits alongside SAP or your CMMS and adds the integrity, reliability and safe-work functions they lack."
+      }
+    ],
+    "insight": "stack",
+    "origin": "prototype-nov-2026",
+    "review": {
+      "status": "draft",
+      "reviewer": "Eng. Abdulrahman El Attar"
+    }
+  },
+  {
+    "slug": "apm-software",
+    "line": "software",
+    "path": "/software/apm-software/",
+    "name": "Asset performance",
+    "h1": "Asset performance",
+    "title": "Asset performance | Mithril Engineering",
+    "description": "One register and one health view for every asset. Software by Mithril, installed on your own servers.",
+    "primary_topic": "Asset performance management (APM) software",
+    "summary": "One register and one health view for every asset.",
+    "intro": "The register every other module builds on, with a live health view from inspection, maintenance and risk data.",
+    "scope": [
+      {
+        "item": "Asset register",
+        "detail": "Hierarchy, technical attributes and documents for each asset"
+      },
+      {
+        "item": "Health index",
+        "detail": "Configurable scoring from condition, risk, failures and overdue work"
+      },
+      {
+        "item": "Integrity operating windows",
+        "detail": "Limit tracking with excursion logging"
+      },
+      {
+        "item": "Anomaly management",
+        "detail": "Register of defects and temporary repairs with risk and due dates"
+      },
+      {
+        "item": "Dashboards",
+        "detail": "Site, system and equipment-level views"
+      }
+    ],
+    "deliverables": [
+      "Asset health dashboard",
+      "Anomaly register",
+      "Operating window excursion reports"
+    ],
+    "standards": [
+      "ISO 14224",
+      "ISO 55001",
+      "API 584"
+    ],
+    "faq": [
+      {
+        "q": "Where does the data come from?",
+        "a": "From your CMMS, inspection records and the other suite modules, loaded and cleaned at set-up."
+      },
+      {
+        "q": "Can we define our own health score?",
+        "a": "Yes. Weightings and inputs are configurable by equipment class."
+      }
+    ],
+    "insight": null,
+    "origin": "prototype-nov-2026",
+    "review": {
+      "status": "draft",
+      "reviewer": "Eng. Abdulrahman El Attar"
+    }
+  },
+  {
+    "slug": "rbi-software",
+    "line": "software",
+    "path": "/software/rbi-software/",
+    "name": "Risk-based inspection software",
+    "h1": "Risk-based inspection software",
+    "title": "Risk-based inspection software | Mithril Engineering",
+    "description": "Risk ranking and inspection plans that stay current. Software by Mithril, installed on your own servers.",
+    "primary_topic": "Risk-based inspection (RBI) software to API 580 and API 581",
+    "summary": "Risk ranking and inspection plans that stay current.",
+    "intro": "Keeps the RBI study alive. Risk is recalculated after each inspection and plans update with it.",
+    "scope": [
+      {
+        "item": "Risk calculation",
+        "detail": "Probability and consequence of failure by component, with a configurable risk matrix"
+      },
+      {
+        "item": "Damage mechanisms",
+        "detail": "Mechanism library with susceptibility and rate inputs"
+      },
+      {
+        "item": "Corrosion loops",
+        "detail": "Loop and circuit definition with condition monitoring locations"
+      },
+      {
+        "item": "Thickness data",
+        "detail": "Measurement history, corrosion rates and remaining life"
+      },
+      {
+        "item": "Inspection planning",
+        "detail": "Risk-driven plans with method, effectiveness and dates"
+      },
+      {
+        "item": "Evergreening",
+        "detail": "Risk updated automatically when inspection results are entered"
+      }
+    ],
+    "deliverables": [
+      "Live risk register",
+      "Inspection plans and work lists",
+      "Risk and remaining life reports"
+    ],
+    "standards": [
+      "API 580",
+      "API 581",
+      "API 571",
+      "API 510",
+      "API 570"
+    ],
+    "faq": [
+      {
+        "q": "Can an existing RBI study be loaded?",
+        "a": "Yes. We migrate existing studies and thickness data during set-up."
+      },
+      {
+        "q": "Does it cover tanks and pipelines?",
+        "a": "The module covers pressure equipment and piping first, with tanks handled on the same risk framework."
+      }
+    ],
+    "insight": "risk",
+    "origin": "prototype-nov-2026",
+    "review": {
+      "status": "draft",
+      "reviewer": "Eng. Abdulrahman El Attar"
+    }
+  },
+  {
+    "slug": "rcm-reliability-software",
+    "line": "software",
+    "path": "/software/rcm-reliability-software/",
+    "name": "Reliability and maintenance analytics",
+    "h1": "Reliability and maintenance analytics",
+    "title": "Reliability and maintenance analytics | Mithril Engineering",
+    "description": "RCM studies, bad actors, backlog and cost from your own CMMS data. Software by Mithril, installed on your own servers.",
+    "primary_topic": "RCM and reliability analytics software for maintenance",
+    "summary": "RCM studies, bad actors, backlog and cost from your own CMMS data.",
+    "intro": "Runs reliability-centred maintenance studies and turns work-order history into reliability and performance measures.",
+    "scope": [
+      {
+        "item": "RCM workspace",
+        "detail": "Functions, failure modes, effects and task selection, with a reusable library"
+      },
+      {
+        "item": "Bad actor analysis",
+        "detail": "Ranking by cost, downtime and repeat failures"
+      },
+      {
+        "item": "Reliability metrics",
+        "detail": "MTBF, MTTR and availability by equipment class and system"
+      },
+      {
+        "item": "Weibull analysis",
+        "detail": "Life data fitting from failure history"
+      },
+      {
+        "item": "Maintenance KPIs",
+        "detail": "Schedule and PM compliance, backlog and cost trends"
+      },
+      {
+        "item": "CMMS connection",
+        "detail": "Direct loading from SAP PM and other systems"
+      }
+    ],
+    "deliverables": [
+      "Maintenance strategy by equipment",
+      "Bad actor list",
+      "KPI dashboards"
+    ],
+    "standards": [
+      "SAE JA1011",
+      "ISO 14224",
+      "EN 15341"
+    ],
+    "faq": [
+      {
+        "q": "Do we need clean data first?",
+        "a": "It helps, but the module also shows where coding is poor, which is often the first finding."
+      },
+      {
+        "q": "Can strategies be pushed back to the CMMS?",
+        "a": "Yes. Approved tasks export as maintenance plans and task lists."
+      }
+    ],
+    "insight": "pf",
+    "origin": "prototype-nov-2026",
+    "review": {
+      "status": "draft",
+      "reviewer": "Eng. Abdulrahman El Attar"
+    }
+  },
+  {
+    "slug": "turnaround-planner",
+    "line": "software",
+    "path": "/software/turnaround-planner/",
+    "name": "Turnaround planner",
+    "h1": "Turnaround planner",
+    "title": "Turnaround planner | Mithril Engineering",
+    "description": "Scope, schedule and readiness for every shutdown. Software by Mithril, installed on your own servers.",
+    "primary_topic": "Turnaround and shutdown planning software",
+    "summary": "Scope, schedule and readiness for every shutdown.",
+    "intro": "Built by people who have planned shutdowns. It holds the work list, the challenge decisions, the schedule and the readiness status in one place.",
+    "scope": [
+      {
+        "item": "Work list management",
+        "detail": "Scope collection from inspection, maintenance and projects, with freeze control"
+      },
+      {
+        "item": "Scope challenge",
+        "detail": "Risk-based review workflow with recorded decisions"
+      },
+      {
+        "item": "Planning",
+        "detail": "Work packs, resources, materials and durations"
+      },
+      {
+        "item": "Readiness tracking",
+        "detail": "Gate criteria and status by area and discipline"
+      },
+      {
+        "item": "Execution",
+        "detail": "Progress capture and emergent work control"
+      },
+      {
+        "item": "Close-out",
+        "detail": "Lessons learned carried into the next event"
+      }
+    ],
+    "deliverables": [
+      "Frozen work list",
+      "Readiness dashboard",
+      "Progress and close-out reports"
+    ],
+    "standards": [
+      "Company turnaround standards",
+      "API 510",
+      "API 570"
+    ],
+    "faq": [
+      {
+        "q": "Does it replace scheduling software?",
+        "a": "It manages scope, readiness and progress, and exchanges schedule data with your scheduling tool."
+      },
+      {
+        "q": "Can it handle several shutdowns?",
+        "a": "Yes. Each event keeps its own scope, and history carries forward."
+      }
+    ],
+    "insight": "ta",
+    "origin": "prototype-nov-2026",
+    "review": {
+      "status": "draft",
+      "reviewer": "Eng. Abdulrahman El Attar"
+    }
+  },
+  {
+    "slug": "electronic-permit-to-work",
+    "line": "software",
+    "path": "/software/electronic-permit-to-work/",
+    "name": "Electronic permit to work",
+    "h1": "Electronic permit to work",
+    "title": "Electronic permit to work | Mithril Engineering",
+    "description": "Permits and isolations issued and tracked digitally. Software by Mithril, installed on your own servers.",
+    "primary_topic": "Electronic permit to work (ePTW) software for oil and gas",
+    "summary": "Permits and isolations issued and tracked digitally.",
+    "intro": "Replaces paper permits with a controlled digital process. Everyone sees what work is live, where, and under which isolations.",
+    "scope": [
+      {
+        "item": "Permit workflow",
+        "detail": "Request, risk assessment, approval, issue, suspension and close-out"
+      },
+      {
+        "item": "Permit types",
+        "detail": "Hot work, cold work, confined space, excavation, working at height and electrical"
+      },
+      {
+        "item": "Isolation management",
+        "detail": "Isolation certificates, lock-out points and long-term isolation register"
+      },
+      {
+        "item": "Conflict detection",
+        "detail": "Flags simultaneous operations and conflicting work in the same area"
+      },
+      {
+        "item": "Gas testing",
+        "detail": "Gas test records tied to the permit"
+      },
+      {
+        "item": "Field use",
+        "detail": "Works on tablets at the worksite, with offline tolerance"
+      }
+    ],
+    "deliverables": [
+      "Live permit board",
+      "Isolation register",
+      "Permit audit reports"
+    ],
+    "standards": [
+      "HSG250",
+      "Energy Institute and IOGP permit to work guidance",
+      "ISO 45001"
+    ],
+    "faq": [
+      {
+        "q": "Has it been used in the field?",
+        "a": "Yes. It has been trialled in live upstream operations in Egypt."
+      },
+      {
+        "q": "Does it work where connectivity is poor?",
+        "a": "Yes. It is designed for remote sites and runs on local servers."
+      }
+    ],
+    "insight": null,
+    "origin": "prototype-nov-2026",
+    "review": {
+      "status": "draft",
+      "reviewer": "Eng. Abdulrahman El Attar"
+    }
+  },
+  {
+    "slug": "management-of-change",
+    "line": "software",
+    "path": "/software/management-of-change/",
+    "name": "Management of change",
+    "h1": "Management of change",
+    "title": "Management of change | Mithril Engineering",
+    "description": "Every change reviewed, approved and closed out. Software by Mithril, installed on your own servers.",
+    "primary_topic": "Management of change (MOC) software for process safety",
+    "summary": "Every change reviewed, approved and closed out.",
+    "intro": "A controlled workflow for technical, organisational and procedural change, from request to pre-start-up review.",
+    "scope": [
+      {
+        "item": "Change request",
+        "detail": "Classification, justification and scope definition"
+      },
+      {
+        "item": "Risk review",
+        "detail": "Screening checklists and links to HAZOP and other studies"
+      },
+      {
+        "item": "Approval",
+        "detail": "Role-based technical and management approval routes"
+      },
+      {
+        "item": "Action tracking",
+        "detail": "Implementation actions, document updates and training"
+      },
+      {
+        "item": "Pre-start-up review",
+        "detail": "Checklist and sign-off before the change goes live"
+      },
+      {
+        "item": "Temporary changes",
+        "detail": "Expiry control and extension approval"
+      }
+    ],
+    "deliverables": [
+      "Change register",
+      "Overdue action reports",
+      "Audit trail for every change"
+    ],
+    "standards": [
+      "CCPS RBPS",
+      "OSHA 1910.119",
+      "Energy Institute PSM framework"
+    ],
+    "faq": [
+      {
+        "q": "Does it cover temporary changes?",
+        "a": "Yes, with expiry dates and an approval step for any extension."
+      },
+      {
+        "q": "Can it link to drawings and documents?",
+        "a": "Yes. Each change lists the documents that must be updated and tracks them to closure."
+      }
+    ],
+    "insight": null,
+    "origin": "prototype-nov-2026",
+    "review": {
+      "status": "draft",
+      "reviewer": "Eng. Abdulrahman El Attar"
+    }
+  },
+  {
+    "slug": "barrier-status",
+    "line": "software",
+    "path": "/software/barrier-status/",
+    "name": "Barrier status",
+    "h1": "Barrier status",
+    "title": "Barrier status | Mithril Engineering",
+    "description": "Live health of your safety-critical barriers. Software by Mithril, installed on your own servers.",
+    "primary_topic": "Barrier management software and safety-critical element status",
+    "summary": "Live health of your safety-critical barriers.",
+    "intro": "Shows whether each barrier would work on demand, built from test results, defects and overrides.",
+    "scope": [
+      {
+        "item": "Barrier model",
+        "detail": "Barriers and safety-critical elements mapped to major accident hazards"
+      },
+      {
+        "item": "Status logic",
+        "detail": "Health derived from performance standard test results, open defects and impairments"
+      },
+      {
+        "item": "Overrides and bypasses",
+        "detail": "Live register with duration and approval"
+      },
+      {
+        "item": "Cumulative risk",
+        "detail": "Combined view of degraded barriers by area"
+      },
+      {
+        "item": "Deferrals",
+        "detail": "Risk-assessed deferral workflow"
+      },
+      {
+        "item": "Reporting",
+        "detail": "Asset, system and barrier-level views for managers"
+      }
+    ],
+    "deliverables": [
+      "Live barrier dashboard",
+      "Impairment and deferral registers",
+      "Verification reports"
+    ],
+    "standards": [
+      "Energy Institute SCE guidance",
+      "IOGP 415",
+      "IOGP 544"
+    ],
+    "faq": [
+      {
+        "q": "How is this different from an overdue maintenance report?",
+        "a": "It measures whether barriers work, from test results and impairments. Overdue work is only one input."
+      },
+      {
+        "q": "Where does the data come from?",
+        "a": "From your CMMS, test records and override logs."
+      }
+    ],
+    "insight": "barrier",
+    "origin": "prototype-nov-2026",
+    "review": {
+      "status": "draft",
+      "reviewer": "Eng. Abdulrahman El Attar"
+    }
+  },
+  {
+    "slug": "competency-assessment",
+    "line": "software",
+    "path": "/software/competency-assessment/",
+    "name": "Competency assessment",
+    "h1": "Competency assessment",
+    "title": "Competency assessment | Mithril Engineering",
+    "description": "Online examination of many candidates at once. Software by Mithril, installed on your own servers.",
+    "primary_topic": "Competency assessment and online examination software",
+    "summary": "Online examination of many candidates at once.",
+    "intro": "Assesses technical competence against defined role requirements, for recruitment, assurance and training needs.",
+    "scope": [
+      {
+        "item": "Question banks",
+        "detail": "Discipline and role-based banks with difficulty levels"
+      },
+      {
+        "item": "Parallel examination",
+        "detail": "Many candidates examined at the same time, online"
+      },
+      {
+        "item": "Role profiles",
+        "detail": "Results mapped to competency requirements by role"
+      },
+      {
+        "item": "Gap reporting",
+        "detail": "Individual and team gap analysis"
+      },
+      {
+        "item": "Integrity controls",
+        "detail": "Randomised papers and timed sessions"
+      }
+    ],
+    "deliverables": [
+      "Individual result reports",
+      "Team competency matrix",
+      "Training needs analysis"
+    ],
+    "standards": [
+      "ISO 10015",
+      "ISO 9001 competence requirements"
+    ],
+    "faq": [
+      {
+        "q": "Can we use our own questions?",
+        "a": "Yes. You can load your own banks or use ours as a base."
+      },
+      {
+        "q": "Is it only for recruitment?",
+        "a": "No. It is also used for periodic assurance and to plan training."
+      }
+    ],
+    "insight": null,
+    "origin": "prototype-nov-2026",
+    "review": {
+      "status": "draft",
+      "reviewer": "Eng. Abdulrahman El Attar"
+    }
+  },
+  {
+    "slug": "custom-systems",
+    "line": "software",
+    "path": "/software/custom-systems/",
+    "name": "Custom systems",
+    "h1": "Custom systems",
+    "title": "Custom systems | Mithril Engineering",
+    "description": "Material management, maintenance dashboards and other systems built to order. Software by Mithril, installed on your own servers.",
+    "primary_topic": "Custom industrial software: material management systems and maintenance dashboards",
+    "summary": "Material management, maintenance dashboards and other systems built to order.",
+    "intro": "When no product fits, we build one. Our engineers define the logic and our developers deliver it on your infrastructure.",
+    "scope": [
+      {
+        "item": "Material management",
+        "detail": "Stock, reservations, receipts and min-max control for MRO inventory"
+      },
+      {
+        "item": "Maintenance dashboards",
+        "detail": "Backlog, compliance and cost views from CMMS data"
+      },
+      {
+        "item": "Inventory analytics",
+        "detail": "Slow-moving, obsolete and critical spares analysis"
+      },
+      {
+        "item": "Workflow tools",
+        "detail": "Approvals, registers and trackers that replace spreadsheets"
+      },
+      {
+        "item": "Integration",
+        "detail": "Connection to SAP and other source systems"
+      }
+    ],
+    "deliverables": [
+      "Deployed system on your servers",
+      "User and administrator training",
+      "Source documentation"
+    ],
+    "standards": [
+      "Built to client specification"
+    ],
+    "faq": [
+      {
+        "q": "Have you delivered custom systems before?",
+        "a": "Yes, including a material management system and a maintenance dashboard for field operations in Iraq."
+      },
+      {
+        "q": "How long does a custom build take?",
+        "a": "A first working version usually arrives within weeks, then improves in short cycles with its users."
+      }
+    ],
+    "insight": null,
+    "origin": "prototype-nov-2026",
+    "review": {
+      "status": "draft",
+      "reviewer": "Eng. Abdulrahman El Attar"
+    }
+  },
+  {
+    "slug": "electrical-integrity",
+    "line": "engineering",
+    "path": "/engineering/electrical-integrity/",
+    "name": "Electrical integrity and maintenance",
+    "h1": "Electrical integrity and maintenance",
+    "title": "Electrical integrity and maintenance | Mithril Engineering",
+    "description": "Electrical studies, condition assessment and maintenance strategy for industrial power systems. Senior engineers in Egypt, working across the region.",
+    "primary_topic": "Electrical asset integrity, power system studies and electrical maintenance",
+    "summary": "Electrical studies, condition assessment and maintenance strategy for industrial power systems.",
+    "intro": "Electrical failures stop plants and start fires. We assess the condition of the power system, study how it behaves under fault, and set the maintenance that keeps it safe.",
+    "scope": [
+      {
+        "item": "Power system studies",
+        "detail": "Load flow, short circuit, motor starting and protection coordination"
+      },
+      {
+        "item": "Arc flash",
+        "detail": "Incident energy study, labelling and work practice requirements"
+      },
+      {
+        "item": "Hazardous areas",
+        "detail": "Ex equipment inspection, registers and compliance review"
+      },
+      {
+        "item": "Condition assessment",
+        "detail": "Transformers, switchgear, motors, cables, UPS and batteries, with diagnostic test review"
+      },
+      {
+        "item": "Earthing and lightning",
+        "detail": "Earthing system assessment, testing and lightning protection review"
+      },
+      {
+        "item": "Maintenance strategy",
+        "detail": "Task and interval selection for electrical equipment, loaded into the CMMS"
+      },
+      {
+        "item": "Obsolescence and upgrade",
+        "detail": "Life assessment and replacement planning for switchgear, relays and drives"
+      }
+    ],
+    "deliverables": [
+      "Study reports with calculations",
+      "Protection settings schedule",
+      "Electrical condition and risk register",
+      "Hazardous area inspection register",
+      "Electrical maintenance plan"
+    ],
+    "standards": [
+      "IEC 60909",
+      "IEEE 1584",
+      "NFPA 70B",
+      "NFPA 70E",
+      "IEC 60079-14",
+      "IEC 60079-17",
+      "IEC 60364",
+      "IEC 62305"
+    ],
+    "faq": [
+      {
+        "q": "What is electrical integrity?",
+        "a": "Confidence that electrical equipment will do its job safely for its planned life. It combines studies, inspection, testing and maintenance."
+      },
+      {
+        "q": "How often should an arc flash study be reviewed?",
+        "a": "When the system changes, and at set intervals. The review confirms that fault levels, settings and labels still match the site."
+      }
+    ],
+    "insight": null,
+    "origin": "new-dec-2026",
+    "review": {
+      "status": "draft",
+      "reviewer": "Eng. Abdulrahman El Attar"
+    }
+  },
+  {
+    "slug": "chemicals-management",
+    "line": "engineering",
+    "path": "/engineering/chemicals-management/",
+    "name": "Chemicals management",
+    "h1": "Chemicals management",
+    "title": "Chemicals management | Mithril Engineering",
+    "description": "Production and process chemical programmes: selection, dosing, performance and cost. Senior engineers in Egypt, working across the region.",
+    "primary_topic": "Chemicals management for oil and gas: corrosion inhibitor, scale and biocide programmes",
+    "summary": "Production and process chemical programmes: selection, dosing, performance and cost.",
+    "intro": "Chemical programmes protect the plant only when the right product reaches the right place at the right dose. We review, design and run them against measured results.",
+    "scope": [
+      {
+        "item": "Programme review",
+        "detail": "Baseline of products, injection points, dose rates, cost and results"
+      },
+      {
+        "item": "Corrosion inhibitor",
+        "detail": "Selection, test programme, dosing and availability targets, linked to coupon and probe data"
+      },
+      {
+        "item": "Scale, wax and hydrate",
+        "detail": "Risk assessment, inhibitor selection and monitoring"
+      },
+      {
+        "item": "Bacteria and H2S",
+        "detail": "Biocide and scavenger programmes with monitoring"
+      },
+      {
+        "item": "Water treatment",
+        "detail": "Cooling, boiler and injection water programmes and limits"
+      },
+      {
+        "item": "Injection hardware",
+        "detail": "Quill location, pump sizing and injection reliability"
+      },
+      {
+        "item": "Supplier management",
+        "detail": "Specifications, performance indicators and tender evaluation"
+      },
+      {
+        "item": "Chemical safety",
+        "detail": "Storage, handling, compatibility and data sheet control"
+      }
+    ],
+    "deliverables": [
+      "Chemical management strategy",
+      "Injection point and dosage register",
+      "Laboratory and field test plan",
+      "Performance dashboard specification",
+      "Supplier performance indicators"
+    ],
+    "standards": [
+      "AMPP SP0775",
+      "ASTM G170",
+      "ASTM G184",
+      "AMPP TM0194",
+      "API RP 38",
+      "OSHA 1910.1200"
+    ],
+    "faq": [
+      {
+        "q": "How do you know a corrosion inhibitor works?",
+        "a": "Compare measured corrosion rates from coupons and probes with injection availability and residuals over time. A dose rate alone proves nothing."
+      },
+      {
+        "q": "Can chemical cost be reduced safely?",
+        "a": "Often, by matching dose to measured risk and fixing injection reliability. Each change is trialled and monitored."
+      }
+    ],
+    "insight": null,
+    "origin": "new-dec-2026",
+    "review": {
+      "status": "draft",
+      "reviewer": "Eng. Hossam Omar"
+    }
+  },
+  {
+    "slug": "business-transformation",
+    "line": "transformation",
+    "path": "/transformation/business-transformation/",
+    "name": "Business transformation",
+    "h1": "Business transformation",
+    "title": "Business transformation | Mithril Engineering",
+    "description": "Find what holds the business back, fix it, and prove the result. For industrial companies in Egypt and the region.",
+    "primary_topic": "Business transformation consulting for industrial and energy companies",
+    "summary": "Find what holds the business back, fix it, and prove the result.",
+    "intro": "We find the bottlenecks that cost an industrial business money, time or safety, and work with its people until the numbers move.",
+    "scope": [
+      {
+        "item": "Diagnosis",
+        "detail": "Interviews, site observation and data to find the real constraints"
+      },
+      {
+        "item": "Value case",
+        "detail": "Each problem sized in money, risk or time, and ranked"
+      },
+      {
+        "item": "Operating model",
+        "detail": "Roles, decisions, meetings and measures redesigned around the work"
+      },
+      {
+        "item": "Process redesign",
+        "detail": "Maintenance, materials, finance and safety processes simplified"
+      },
+      {
+        "item": "Change management",
+        "detail": "Leadership alignment, training and coaching on site"
+      },
+      {
+        "item": "Tracking",
+        "detail": "Benefits measured against an agreed baseline"
+      }
+    ],
+    "deliverables": [
+      "Diagnosis and baseline",
+      "Transformation roadmap with value case",
+      "New operating model and procedures",
+      "Benefits tracking report"
+    ],
+    "standards": [
+      "ISO 9001",
+      "ISO 55001",
+      "ISO 56002"
+    ],
+    "faq": [
+      {
+        "q": "How is this different from an integrity study?",
+        "a": "A study answers a technical question. Transformation changes how the company works, so the answer is acted on."
+      },
+      {
+        "q": "How is success measured?",
+        "a": "Against a baseline and targets agreed before work starts."
+      }
+    ],
+    "insight": null,
+    "origin": "new-dec-2026",
+    "review": {
+      "status": "draft",
+      "reviewer": "Eng. Abdulrahman El Attar"
+    }
+  },
+  {
+    "slug": "digital-transformation",
+    "line": "transformation",
+    "path": "/transformation/digital-transformation/",
+    "name": "Digital transformation",
+    "h1": "Digital transformation",
+    "title": "Digital transformation | Mithril Engineering",
+    "description": "A practical path from paper and spreadsheets to connected systems people use. For industrial companies in Egypt and the region.",
+    "primary_topic": "Digital transformation for oil and gas, energy and industrial plants",
+    "summary": "A practical path from paper and spreadsheets to connected systems people use.",
+    "intro": "We put order into data and processes first, then add the systems that make daily work faster. Each step is useful by itself and prepares the company for AI.",
+    "scope": [
+      {
+        "item": "Digital maturity assessment",
+        "detail": "Systems, data, skills and pain points, by department"
+      },
+      {
+        "item": "Roadmap",
+        "detail": "Sequenced projects with cost, owner and expected value"
+      },
+      {
+        "item": "Architecture",
+        "detail": "How SAP, the CMMS, historians, documents and new tools fit together"
+      },
+      {
+        "item": "Quick wins",
+        "detail": "Permits, changes, inspections and reports moved from paper to workflow"
+      },
+      {
+        "item": "Data readiness",
+        "detail": "Master data, tags and documents cleaned to a standard"
+      },
+      {
+        "item": "Cybersecurity by design",
+        "detail": "Network zones, access and on-premises options"
+      },
+      {
+        "item": "Adoption",
+        "detail": "Training, support and usage measurement"
+      }
+    ],
+    "deliverables": [
+      "Digital maturity report",
+      "Transformation roadmap and business case",
+      "Target architecture",
+      "Working systems, delivered in stages"
+    ],
+    "standards": [
+      "ISO 55001",
+      "ISO 14224",
+      "ISO/IEC 27001",
+      "IEC 62443",
+      "ISO 8000"
+    ],
+    "faq": [
+      {
+        "q": "Where should a plant start?",
+        "a": "With one costly daily process and the data behind it. A working result builds the support and the data for the next step."
+      },
+      {
+        "q": "Do we need to replace SAP?",
+        "a": "No. New tools sit alongside SAP or your CMMS and exchange data with it."
+      }
+    ],
+    "insight": null,
+    "origin": "new-dec-2026",
+    "review": {
+      "status": "draft",
+      "reviewer": "Eng. Abdulrahman El Attar"
+    }
+  }
+]

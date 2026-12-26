@@ -1,0 +1,82 @@
+site,path,type,title,topic,reader_intent
+gateway,/,gateway,Mithril Technologies,Mithril Technologies,Find the right company
+engineering,/,home,"Mithril Engineering | Integrity, Safety, Software and AI","industrial engineering and transformation company, Egypt",Understand and trust
+engineering,/engineering/,line,Engineering and consulting | Mithril,Engineering and consulting,Compare services
+engineering,/transformation/,line,Business and digital transformation | Mithril,Business and digital transformation,Compare services
+engineering,/ai/,line,AI solutions and forward deployment | Mithril,AI solutions and forward deployment,Compare services
+engineering,/software/,line,Our software | Mithril,Our software,Compare services
+engineering,/engineering/asset-integrity-rbi/,service,Asset integrity management and RBI | Mithril Engineering,Asset integrity management and risk-based inspection (RBI) to API 580 and API 581,Find a provider for this work
+engineering,/engineering/fitness-for-service/,service,Fitness-for-service and advanced assessment | Mithril,"Fitness-for-service (FFS) assessment to API 579-1/ASME FFS-1, Level 1 to 3",Find a provider for this work
+engineering,/engineering/pipeline-integrity/,service,Pipeline integrity management | Mithril Engineering,"Pipeline integrity management, ILI data assessment, ECDA and defect assessment",Find a provider for this work
+engineering,/engineering/cathodic-protection/,service,Cathodic protection and interference | Mithril Engineering,"Cathodic protection design, CIPS and DCVG surveys, AC interference mitigation",Find a provider for this work
+engineering,/engineering/corrosion-materials/,service,Corrosion engineering and materials | Mithril Engineering,"Corrosion engineering, materials selection and sour service to ISO 15156",Find a provider for this work
+engineering,/engineering/tank-integrity/,service,Storage tank integrity | Mithril Engineering,"Storage tank integrity, API 653 assessment and tank RBI",Find a provider for this work
+engineering,/engineering/inspection-ndt/,service,Inspection engineering and advanced NDT | Mithril,"Inspection engineering and advanced NDT: LRUT guided wave, PAUT, TOFD, PEC",Find a provider for this work
+engineering,/engineering/process-safety-risk/,service,Process safety management and HAZOP | Mithril Engineering,"Process safety management: HAZOP, LOPA, QRA and consequence modelling",Find a provider for this work
+engineering,/engineering/bowtie-analysis/,service,Bow-tie analysis | Mithril Engineering,Bow-tie analysis and major accident hazard barrier modelling,Find a provider for this work
+engineering,/engineering/qra-consequence-modelling/,service,QRA and consequence modelling | Mithril Engineering,"Quantitative risk assessment (QRA) and fire, explosion and dispersion modelling",Find a provider for this work
+engineering,/engineering/fire-explosion-risk/,service,Fire and explosion risk and facility siting | Mithril,Fire and explosion risk assessment (FERA) and facility siting to API 752,Find a provider for this work
+engineering,/engineering/safety-case/,service,Safety case and ALARP demonstration | Mithril Engineering,"Safety case, HSE case and ALARP demonstration for major accident hazards",Find a provider for this work
+engineering,/engineering/ram-study/,service,RAM and production availability studies | Mithril,RAM study and production availability modelling to ISO 20815,Find a provider for this work
+engineering,/engineering/relief-flare-studies/,service,"Relief, flare and blowdown studies | Mithril Engineering","Relief, flare and blowdown studies to API 520 and API 521",Find a provider for this work
+engineering,/engineering/functional-safety-sil/,service,Functional safety and SIL | Mithril Engineering,"Functional safety, SIL determination and SIL verification to IEC 61511",Find a provider for this work
+engineering,/engineering/barrier-management/,service,Barrier management and safety-critical elements | Mithril,"Safety-critical elements, performance standards and barrier management",Find a provider for this work
+engineering,/engineering/reliability-ram/,service,Reliability engineering and RAM | Mithril Engineering,"Reliability engineering: RCM, FMECA, RAM modelling and Weibull analysis",Find a provider for this work
+engineering,/engineering/maintenance-sap-pm/,service,Maintenance management and SAP PM | Mithril Engineering,"Maintenance management, planning and scheduling, SAP PM and CMMS optimisation",Find a provider for this work
+engineering,/engineering/turnarounds/,service,Turnarounds and shutdowns | Mithril Engineering,"Turnaround and shutdown planning, scope challenge and interval extension",Find a provider for this work
+engineering,/engineering/life-extension/,service,Ageing assets and life extension | Mithril Engineering,"Ageing asset management, remaining life assessment and life extension",Find a provider for this work
+engineering,/engineering/management-systems/,service,Management systems and competency | Mithril Engineering,"Management systems, ISO 55001, operational readiness and competency assurance",Find a provider for this work
+engineering,/transformation/organisation-build/,service,Company and organisation build | Mithril Engineering,"Operating company set-up, organisation design and operating model",Find a provider for this work
+engineering,/transformation/material-management/,service,Material and inventory management | Mithril Engineering,"Material management, MRO inventory optimisation and warehouse systems",Find a provider for this work
+engineering,/transformation/finance-systems/,service,Finance and cost control systems | Mithril Engineering,"Finance systems, budgeting and cost control for industrial operators",Find a provider for this work
+engineering,/transformation/process-digitalization/,service,Business process digitalization | Mithril Engineering,Business process digitalization and workflow automation for industry,Find a provider for this work
+engineering,/ai/ai-transformation/,service,AI transformation strategy | Mithril Engineering,"AI transformation for oil, gas and industrial operators",Find a provider for this work
+engineering,/ai/forward-deployed-engineering/,service,Forward deployed engineering | Mithril Engineering,Forward deployed engineering for industrial digitalization,Find a provider for this work
+engineering,/ai/private-llm/,service,Private language model deployment | Mithril Engineering,Private LLM deployment on-premises and air-gapped for industry,Find a provider for this work
+engineering,/ai/knowledge-rag/,service,Knowledge systems and electronic archiving | Mithril,RAG knowledge systems and electronic archiving for engineering documents,Find a provider for this work
+engineering,/ai/engineering-agents/,service,Engineering AI agents | Mithril Engineering,"AI agents for inspection, corrosion, RBI and reliability engineering",Find a provider for this work
+engineering,/ai/drawing-intelligence/,service,Engineering drawing intelligence | Mithril Engineering,P&ID digitization and engineering drawing intelligence with AI,Find a provider for this work
+engineering,/ai/predictive-analytics/,service,Predictive analytics and machine learning | Mithril,"Predictive maintenance, anomaly detection and machine learning for asset integrity",Find a provider for this work
+engineering,/ai/data-foundation/,service,Data foundation and integration | Mithril Engineering,"Industrial data foundation, master data and SAP integration for AI",Find a provider for this work
+engineering,/software/aipsm-suite/,software,AIPSM suite | Mithril Engineering,AIPSM software suite for asset integrity and process safety management,"Compare software, ask for a demo"
+engineering,/software/apm-software/,software,Asset performance | Mithril Engineering,Asset performance management (APM) software,"Compare software, ask for a demo"
+engineering,/software/rbi-software/,software,Risk-based inspection software | Mithril Engineering,Risk-based inspection (RBI) software to API 580 and API 581,"Compare software, ask for a demo"
+engineering,/software/rcm-reliability-software/,software,Reliability and maintenance analytics | Mithril Engineering,RCM and reliability analytics software for maintenance,"Compare software, ask for a demo"
+engineering,/software/turnaround-planner/,software,Turnaround planner | Mithril Engineering,Turnaround and shutdown planning software,"Compare software, ask for a demo"
+engineering,/software/electronic-permit-to-work/,software,Electronic permit to work | Mithril Engineering,Electronic permit to work (ePTW) software for oil and gas,"Compare software, ask for a demo"
+engineering,/software/management-of-change/,software,Management of change | Mithril Engineering,Management of change (MOC) software for process safety,"Compare software, ask for a demo"
+engineering,/software/barrier-status/,software,Barrier status | Mithril Engineering,Barrier management software and safety-critical element status,"Compare software, ask for a demo"
+engineering,/software/competency-assessment/,software,Competency assessment | Mithril Engineering,Competency assessment and online examination software,"Compare software, ask for a demo"
+engineering,/software/custom-systems/,software,Custom systems | Mithril Engineering,Custom industrial software: material management systems and maintenance dashboards,"Compare software, ask for a demo"
+engineering,/engineering/electrical-integrity/,service,Electrical integrity and maintenance | Mithril Engineering,"Electrical asset integrity, power system studies and electrical maintenance",Find a provider for this work
+engineering,/engineering/chemicals-management/,service,Chemicals management | Mithril Engineering,"Chemicals management for oil and gas: corrosion inhibitor, scale and biocide programmes",Find a provider for this work
+engineering,/transformation/business-transformation/,service,Business transformation | Mithril Engineering,Business transformation consulting for industrial and energy companies,Find a provider for this work
+engineering,/transformation/digital-transformation/,service,Digital transformation | Mithril Engineering,"Digital transformation for oil and gas, energy and industrial plants",Find a provider for this work
+engineering,/industries/,hub,Industries We Serve | Mithril Engineering,industrial sectors,Check fit
+engineering,/industries/oil-and-gas/,industry,Oil and gas | Mithril Engineering,"integrity, safety and reliability services for oil and gas",Check sector experience
+engineering,/industries/energy/,industry,Energy and power | Mithril Engineering,"integrity, safety and reliability services for energy and power",Check sector experience
+engineering,/industries/petrochemicals/,industry,Petrochemicals | Mithril Engineering,"integrity, safety and reliability services for petrochemicals",Check sector experience
+engineering,/industries/fertilizers/,industry,Fertilizers | Mithril Engineering,"integrity, safety and reliability services for fertilizers",Check sector experience
+engineering,/industries/construction/,industry,Construction and infrastructure | Mithril Engineering,"integrity, safety and reliability services for construction and infrastructure",Check sector experience
+engineering,/industries/factories/,industry,Factories and manufacturing | Mithril Engineering,"integrity, safety and reliability services for factories and manufacturing",Check sector experience
+engineering,/projects/,page,Projects | Mithril Engineering,track record,Verify
+engineering,/about/,page,About Mithril Engineering,"company, people, ISO 9001",Verify
+engineering,/ai-native/,page,"AI-Native Product, Coming Soon | Mithril",coming product,Register interest
+engineering,/insights/,page,Engineering Insights | Mithril,technical articles,Learn
+engineering,/contact/,page,Talk to an Engineer | Mithril Engineering,contact,Enquire
+engineering,/privacy/,page,Privacy | Mithril Engineering,privacy,Check
+manufacturing,/,home,"Corrosion Monitoring Equipment, Egypt | Mithril",corrosion monitoring equipment manufacturer Egypt,Find a supplier
+manufacturing,/products/,hub,Corrosion Monitoring Products | Mithril,corrosion monitoring products,Browse the range
+manufacturing,/products/corrosion-coupons/,product,Corrosion coupons | Mithril Manufacturing,corrosion coupons; weight loss coupon; corrosion coupon manufacturer; carbon steel coupon AISI 1018,Check the specification and get a quote
+manufacturing,/products/scale-coupons/,product,Scale coupons | Mithril Manufacturing,scale coupon; scale monitoring coupon,Check the specification and get a quote
+manufacturing,/products/coupon-holders/,product,Coupon holders | Mithril Manufacturing,corrosion coupon holder; strip coupon holder,Check the specification and get a quote
+manufacturing,/products/access-fittings/,product,Access fittings | Mithril Manufacturing,corrosion access fitting; 2 inch access fitting; high pressure access fitting,Check the specification and get a quote
+manufacturing,/products/solid-plugs/,product,Solid plugs | Mithril Manufacturing,access fitting solid plug; corrosion coupon plug,Check the specification and get a quote
+manufacturing,/products/protective-covers/,product,Protective covers | Mithril Manufacturing,access fitting protective cover; thread protector,Check the specification and get a quote
+manufacturing,/how-coupon-monitoring-works/,page,How Corrosion Coupon Monitoring Works | Mithril,"corrosion coupon monitoring, corrosion rate calculation",Learn
+manufacturing,/specifications/,page,Specifications and Materials | Mithril Manufacturing,"2 inch access system, coupon materials",Check fit
+manufacturing,/gcc-supply/,page,Supply to the GCC | Mithril Manufacturing,"corrosion coupons supplier Saudi Arabia, UAE, Kuwait, Qatar, Oman, Bahrain",Check delivery and terms
+manufacturing,/about/,page,About Mithril Manufacturing,"manufacturer, made in Egypt, ISO 9001",Verify
+manufacturing,/quote/,page,Get a Quote | Mithril Manufacturing,quote,Enquire
+manufacturing,/contact/,page,Contact Mithril Manufacturing,contact,Enquire
+manufacturing,/privacy/,page,Privacy | Mithril Manufacturing,privacy,Check

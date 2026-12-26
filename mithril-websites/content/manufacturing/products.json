@@ -1,0 +1,199 @@
+[
+  {
+    "slug": "corrosion-coupons",
+    "name": "Corrosion coupons",
+    "path": "/products/corrosion-coupons/",
+    "title": "Corrosion coupons | Mithril Manufacturing",
+    "description": "Weight-loss coupons for measuring internal corrosion rate, cut to any size. Made in Egypt, supplied to Egypt and the GCC.",
+    "summary": "Weight-loss coupons for measuring internal corrosion rate, cut to any size.",
+    "search_topics": [
+      "corrosion coupons",
+      "weight loss coupon",
+      "corrosion coupon manufacturer",
+      "carbon steel coupon AISI 1018"
+    ],
+    "specifications": [
+      {
+        "name": "Main material",
+        "value": "AISI 1018 carbon steel",
+        "status": "stated"
+      },
+      {
+        "name": "Other materials",
+        "value": "Stainless steel 304 and 316, structural steel St 37, others on request",
+        "status": "stated"
+      },
+      {
+        "name": "Sizes",
+        "value": "Any size to order",
+        "status": "stated"
+      },
+      {
+        "name": "Standard strip sizes",
+        "value": "73 x 22 x 3 mm; 152 x 22 x 3 mm",
+        "status": "confirm"
+      },
+      {
+        "name": "Identification",
+        "value": "Serial number on every coupon",
+        "status": "confirm"
+      }
+    ],
+    "photo": "p-coupon.jpg",
+    "review": {
+      "status": "draft",
+      "reviewer": "Eng. Abdulrahman El Attar"
+    }
+  },
+  {
+    "slug": "scale-coupons",
+    "name": "Scale coupons",
+    "path": "/products/scale-coupons/",
+    "title": "Scale coupons | Mithril Manufacturing",
+    "description": "Coupons with graded holes that show scale build-up in the line. Made in Egypt, supplied to Egypt and the GCC.",
+    "summary": "Coupons with graded holes that show scale build-up in the line.",
+    "search_topics": [
+      "scale coupon",
+      "scale monitoring coupon"
+    ],
+    "specifications": [
+      {
+        "name": "Material and sizes",
+        "value": "To order",
+        "status": "confirm"
+      }
+    ],
+    "photo": "p-scale.jpg",
+    "review": {
+      "status": "draft",
+      "reviewer": "Eng. Abdulrahman El Attar"
+    }
+  },
+  {
+    "slug": "coupon-holders",
+    "name": "Coupon holders",
+    "path": "/products/coupon-holders/",
+    "title": "Coupon holders | Mithril Manufacturing",
+    "description": "Holders that place coupons at the right position in the flow. Made in Egypt, supplied to Egypt and the GCC.",
+    "summary": "Holders that place coupons at the right position in the flow.",
+    "search_topics": [
+      "corrosion coupon holder",
+      "strip coupon holder"
+    ],
+    "specifications": [
+      {
+        "name": "Mounting",
+        "value": "Pairs of strip coupons, parallel to flow",
+        "status": "confirm"
+      },
+      {
+        "name": "Length",
+        "value": "Made to line size and monitoring position",
+        "status": "confirm"
+      }
+    ],
+    "photo": "p-holder.jpg",
+    "review": {
+      "status": "draft",
+      "reviewer": "Eng. Abdulrahman El Attar"
+    }
+  },
+  {
+    "slug": "access-fittings",
+    "name": "Access fittings",
+    "path": "/products/access-fittings/",
+    "title": "Access fittings | Mithril Manufacturing",
+    "description": "Fittings that give entry to a line for coupons and probes. Made in Egypt, supplied to Egypt and the GCC.",
+    "summary": "Fittings that give entry to a line for coupons and probes.",
+    "search_topics": [
+      "corrosion access fitting",
+      "2 inch access fitting",
+      "high pressure access fitting"
+    ],
+    "specifications": [
+      {
+        "name": "System",
+        "value": "2-inch access system",
+        "status": "confirm"
+      },
+      {
+        "name": "Working pressure",
+        "value": "6,000 psi (41.3 MPa)",
+        "status": "confirm"
+      },
+      {
+        "name": "Temperature",
+        "value": "-26 to +204 C with standard seals",
+        "status": "confirm"
+      },
+      {
+        "name": "Mounting",
+        "value": "Flareweld; buttweld, socketweld, threaded and flanged on request",
+        "status": "confirm"
+      }
+    ],
+    "photo": "p-fitting.jpg",
+    "review": {
+      "status": "draft",
+      "reviewer": "Eng. Abdulrahman El Attar"
+    }
+  },
+  {
+    "slug": "solid-plugs",
+    "name": "Solid plugs",
+    "path": "/products/solid-plugs/",
+    "title": "Solid plugs | Mithril Manufacturing",
+    "description": "Plugs that seal the access fitting and carry the coupon holder. Made in Egypt, supplied to Egypt and the GCC.",
+    "summary": "Plugs that seal the access fitting and carry the coupon holder.",
+    "search_topics": [
+      "access fitting solid plug",
+      "corrosion coupon plug"
+    ],
+    "specifications": [
+      {
+        "name": "System",
+        "value": "2-inch access system",
+        "status": "confirm"
+      },
+      {
+        "name": "Materials and seals",
+        "value": "CONFIRM",
+        "status": "confirm"
+      }
+    ],
+    "photo": "p-plug.jpg",
+    "review": {
+      "status": "draft",
+      "reviewer": "Eng. Abdulrahman El Attar"
+    }
+  },
+  {
+    "slug": "protective-covers",
+    "name": "Protective covers",
+    "path": "/products/protective-covers/",
+    "title": "Protective covers | Mithril Manufacturing",
+    "description": "Covers that keep access fitting threads clean and protected. Made in Egypt, supplied to Egypt and the GCC.",
+    "summary": "Covers that keep access fitting threads clean and protected.",
+    "search_topics": [
+      "access fitting protective cover",
+      "thread protector"
+    ],
+    "specifications": [
+      {
+        "name": "Fits",
+        "value": "2-inch access fitting",
+        "status": "confirm"
+      },
+      {
+        "name": "Options",
+        "value": "CONFIRM",
+        "status": "confirm"
+      }
+    ],
+    "photo": "p-cover.jpg",
+    "review": {
+      "status": "draft",
+      "reviewer": "Eng. Abdulrahman El Attar"
+    }
+  }
+]

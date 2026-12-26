@@ -1,0 +1,76 @@
+{
+  "note": "The CEO's own list of what Mithril does (25 Dec 2026) and the pages that answer it. Every row must be reachable within two clicks from the home page.",
+  "map": {
+    "Asset integrity": [
+      "asset-integrity-rbi",
+      "fitness-for-service",
+      "pipeline-integrity",
+      "tank-integrity",
+      "inspection-ndt",
+      "life-extension"
+    ],
+    "Electrical integrity": [
+      "electrical-integrity"
+    ],
+    "Maintenance and reliability": [
+      "maintenance-sap-pm",
+      "reliability-ram",
+      "ram-study",
+      "turnarounds"
+    ],
+    "Chemicals management": [
+      "chemicals-management"
+    ],
+    "Cathodic protection and corrosion management": [
+      "cathodic-protection",
+      "corrosion-materials"
+    ],
+    "Process safety management": [
+      "process-safety-risk",
+      "bowtie-analysis",
+      "qra-consequence-modelling",
+      "fire-explosion-risk",
+      "safety-case",
+      "relief-flare-studies",
+      "functional-safety-sil",
+      "barrier-management",
+      "management-of-change"
+    ],
+    "Asset performance management": [
+      "apm-software",
+      "aipsm-suite",
+      "predictive-analytics"
+    ],
+    "Business transformation": [
+      "business-transformation",
+      "organisation-build",
+      "management-systems",
+      "material-management",
+      "finance-systems"
+    ],
+    "Digital transformation": [
+      "digital-transformation",
+      "process-digitalization",
+      "data-foundation"
+    ],
+    "Software": [
+      "aipsm-suite",
+      "rbi-software",
+      "rcm-reliability-software",
+      "turnaround-planner",
+      "electronic-permit-to-work",
+      "barrier-status",
+      "competency-assessment",
+      "custom-systems"
+    ],
+    "AI solutions": [
+      "ai-transformation",
+      "forward-deployed-engineering",
+      "private-llm",
+      "knowledge-rag",
+      "engineering-agents",
+      "drawing-intelligence",
+      "predictive-analytics"
+    ]
+  }
+}

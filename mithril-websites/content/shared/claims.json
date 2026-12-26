@@ -1,0 +1,177 @@
+{
+  "statuses": {
+    "use": "Stated by the CEO. May be published.",
+    "confirm": "Do not publish until the CEO or the client confirms in writing.",
+    "never": "Must not appear on either site or in page source."
+  },
+  "claims": [
+    {
+      "id": "C-FOUNDED",
+      "text": "Founded in 2023 in Maadi, Cairo",
+      "status": "use",
+      "site": "both",
+      "note": ""
+    },
+    {
+      "id": "C-ISO",
+      "text": "ISO 9001 certified",
+      "status": "use",
+      "site": "both",
+      "note": "Both arms, stated by the CEO in November 2026. Ask for certificate number, scope and expiry before launch, and show them."
+    },
+    {
+      "id": "C-SENIOR",
+      "text": "Work is led by senior partner-engineers",
+      "status": "use",
+      "site": "engineering",
+      "note": ""
+    },
+    {
+      "id": "C-SUITE",
+      "text": "AIPSM software suite launched in Q3 2026",
+      "status": "use",
+      "site": "engineering",
+      "note": "List only the modules that a client can see in a demo today."
+    },
+    {
+      "id": "C-AINATIVE",
+      "text": "An AI-native product is coming soon",
+      "status": "use",
+      "site": "engineering",
+      "note": "No name, date or feature list until the CEO gives them."
+    },
+    {
+      "id": "C-MADE",
+      "text": "Made in Egypt",
+      "status": "use",
+      "site": "manufacturing",
+      "note": ""
+    },
+    {
+      "id": "C-MATERIAL",
+      "text": "AISI 1018 main material; 304, 316, St 37 and others on request; any size",
+      "status": "use",
+      "site": "manufacturing",
+      "note": ""
+    },
+    {
+      "id": "C-PPC",
+      "text": "Leads execution of the Petroleum Pipelines Company modernisation programme since September 2025",
+      "status": "confirm",
+      "site": "engineering",
+      "note": "Client approval of name, logo, role and figures. The role has been described in different ways in different documents."
+    },
+    {
+      "id": "C-PPC-NUM",
+      "text": "About 7,000 km of pipelines, 152 tanks, 64 stations",
+      "status": "confirm",
+      "site": "engineering",
+      "note": "Client data. Needs client approval."
+    },
+    {
+      "id": "C-DELTA",
+      "text": "Consortium member in the Delta Fertilizers modernisation programme since October 2026",
+      "status": "confirm",
+      "site": "engineering",
+      "note": "Client and consortium approval, and exact scope."
+    },
+    {
+      "id": "C-SONKER",
+      "text": "Appointed integrity and process safety consultant to Sonker since January 2026",
+      "status": "confirm",
+      "site": "engineering",
+      "note": "Client approval of name and scope."
+    },
+    {
+      "id": "C-PETROCHINA",
+      "text": "Material management system and maintenance dashboard for PetroChina in Iraq, September 2026",
+      "status": "confirm",
+      "site": "engineering",
+      "note": "Client approval."
+    },
+    {
+      "id": "C-BAPETCO-DIG",
+      "text": "Electronic permit to work, management of change, turnaround planner and reliability analytics trialled at Bapetco",
+      "status": "confirm",
+      "site": "engineering",
+      "note": "Needs written agreement from Bapetco on ownership of the software, use of its name, and use in marketing."
+    },
+    {
+      "id": "C-SUPPLY",
+      "text": "Coupons and equipment supplied to Bapetco, Cortec and GPC from Q4 2024",
+      "status": "confirm",
+      "site": "manufacturing",
+      "note": "Client approval of names and logos."
+    },
+    {
+      "id": "C-ONLY",
+      "text": "The only Egyptian or regional manufacturer of internal corrosion monitoring equipment",
+      "status": "confirm",
+      "site": "manufacturing",
+      "note": "Strong claim. Publish only with evidence. Safer: \"made in Egypt by Mithril\"."
+    },
+    {
+      "id": "C-DUTY",
+      "text": "Mithril products qualify for duty-free entry to GCC states under the Greater Arab Free Trade Area, with a certificate of origin",
+      "status": "use",
+      "site": "manufacturing",
+      "note": "Confirmed by the CEO on 25 December 2026. Always mention the certificate of origin. Do not promise the outcome of customs clearance or extend the claim to new products without asking."
+    },
+    {
+      "id": "C-FITS",
+      "text": "Fits existing 2-inch access systems of other makers",
+      "status": "confirm",
+      "site": "manufacturing",
+      "note": "Needs dimensional and pressure test evidence. Do not name other brands."
+    },
+    {
+      "id": "C-247",
+      "text": "Support 24 hours a day",
+      "status": "confirm",
+      "site": "both",
+      "note": "Publish only if someone answers at night."
+    },
+    {
+      "id": "C-PARTNERS",
+      "text": "Partnerships with Sinetest and Hi-Test since November 2024",
+      "status": "use",
+      "site": "both",
+      "note": "On the current public site."
+    },
+    {
+      "id": "C-CAIRO",
+      "text": "Works with Cairo University on joint bids",
+      "status": "confirm",
+      "site": "engineering",
+      "note": "University approval of name use."
+    },
+    {
+      "id": "C-CERTBODY",
+      "text": "Named certification bodies as partners",
+      "status": "never",
+      "site": "both",
+      "note": "Do not name TUV, DNV or Bureau Veritas as partners without a signed agreement."
+    },
+    {
+      "id": "C-PRICES",
+      "text": "Day rates, offers, contract values, margins",
+      "status": "never",
+      "site": "both",
+      "note": "Commercial data."
+    },
+    {
+      "id": "C-CLIENTDATA",
+      "text": "Audit scores, findings or defects of any client",
+      "status": "never",
+      "site": "both",
+      "note": "Confidential client data."
+    },
+    {
+      "id": "C-BIDS",
+      "text": "Bids, lost tenders or offers shown as projects",
+      "status": "never",
+      "site": "both",
+      "note": "An offer is not a reference."
+    }
+  ]
+}

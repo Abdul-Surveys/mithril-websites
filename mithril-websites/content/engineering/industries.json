@@ -1,0 +1,180 @@
+[
+  {
+    "slug": "oil-and-gas",
+    "name": "Oil and gas",
+    "path": "/industries/oil-and-gas/",
+    "assets": [
+      "Wells and flowlines",
+      "Gas plants",
+      "Pipelines",
+      "Terminals and tanks",
+      "Refineries"
+    ],
+    "problems": [
+      "Internal corrosion",
+      "Ageing pipelines",
+      "Overdue inspection",
+      "Major accident hazards"
+    ],
+    "services": [
+      "pipeline-integrity",
+      "asset-integrity-rbi",
+      "cathodic-protection",
+      "process-safety-risk",
+      "chemicals-management"
+    ],
+    "proof": [
+      "C-PPC",
+      "C-SONKER",
+      "C-PETROCHINA"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewer": "Eng. Abdulrahman El Attar"
+    }
+  },
+  {
+    "slug": "energy",
+    "name": "Energy and power",
+    "path": "/industries/energy/",
+    "assets": [
+      "Power stations",
+      "Boilers and turbines",
+      "Substations",
+      "Fuel systems"
+    ],
+    "problems": [
+      "Unplanned outages",
+      "High-temperature damage",
+      "Electrical faults"
+    ],
+    "services": [
+      "electrical-integrity",
+      "reliability-ram",
+      "fitness-for-service",
+      "life-extension",
+      "apm-software"
+    ],
+    "proof": [],
+    "review": {
+      "status": "draft",
+      "reviewer": "Eng. Abdulrahman El Attar"
+    }
+  },
+  {
+    "slug": "petrochemicals",
+    "name": "Petrochemicals",
+    "path": "/industries/petrochemicals/",
+    "assets": [
+      "Reactors",
+      "Heat exchangers",
+      "Columns",
+      "Flare systems"
+    ],
+    "problems": [
+      "Severe damage mechanisms",
+      "Process safety gaps",
+      "Shutdown length"
+    ],
+    "services": [
+      "process-safety-risk",
+      "asset-integrity-rbi",
+      "relief-flare-studies",
+      "turnarounds",
+      "functional-safety-sil"
+    ],
+    "proof": [],
+    "review": {
+      "status": "draft",
+      "reviewer": "Eng. Abdulrahman El Attar"
+    }
+  },
+  {
+    "slug": "fertilizers",
+    "name": "Fertilizers",
+    "path": "/industries/fertilizers/",
+    "assets": [
+      "Ammonia plants",
+      "Urea plants",
+      "Reformers",
+      "Ammonia storage"
+    ],
+    "problems": [
+      "High-temperature hydrogen",
+      "Toxic release risk",
+      "Ageing units"
+    ],
+    "services": [
+      "asset-integrity-rbi",
+      "qra-consequence-modelling",
+      "fitness-for-service",
+      "turnarounds",
+      "electrical-integrity"
+    ],
+    "proof": [
+      "C-DELTA"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewer": "Eng. Abdulrahman El Attar"
+    }
+  },
+  {
+    "slug": "construction",
+    "name": "Construction and infrastructure",
+    "path": "/industries/construction/",
+    "assets": [
+      "Jetties and marine structures",
+      "Reinforced concrete",
+      "Buried services",
+      "Project handover"
+    ],
+    "problems": [
+      "Chloride corrosion",
+      "Poor handover data",
+      "Interface risk"
+    ],
+    "services": [
+      "cathodic-protection",
+      "corrosion-materials",
+      "management-systems",
+      "digital-transformation",
+      "drawing-intelligence"
+    ],
+    "proof": [
+      "C-SONKER"
+    ],
+    "review": {
+      "status": "draft",
+      "reviewer": "Eng. Abdulrahman El Attar"
+    }
+  },
+  {
+    "slug": "factories",
+    "name": "Factories and manufacturing",
+    "path": "/industries/factories/",
+    "assets": [
+      "Production lines",
+      "Utilities",
+      "Electrical distribution",
+      "Warehouses"
+    ],
+    "problems": [
+      "Breakdowns",
+      "Spare parts cost",
+      "Paper processes"
+    ],
+    "services": [
+      "maintenance-sap-pm",
+      "material-management",
+      "business-transformation",
+      "electrical-integrity",
+      "ai-transformation"
+    ],
+    "proof": [],
+    "review": {
+      "status": "draft",
+      "reviewer": "Eng. Abdulrahman El Attar"
+    }
+  }
+]
